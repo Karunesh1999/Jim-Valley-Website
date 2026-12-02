@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-teal-deep: #174B55;
+  --color-teal-mid: #235F68;
+  --color-charcoal: #25201C;
+  --color-cream: #F4EFDF;
+  --color-offwhite: #FCFAF3;
+  --color-amber-gold: #C68A22;
+  --color-gold-soft: #D5AD62;
+  --color-olive-muted: #737B4B;
+  --color-border-warm: #DCD3BE;
+  --color-ink: #29251F;
+  --color-ink-muted: #746E63;
+
+  /* Rainbow Planet natural accents */
+  --color-rp-green: #4D8B55;
+  --color-rp-sky: #4E8FB5;
+  --color-rp-sun: #D9A738;
+  --color-rp-coral: #D96B52;
+  --color-rp-rose: #B85C7A;
+
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-display: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #29251F;
+    background-color: #F4EFDF;
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Subtle vintage paper grain overlay utility */
+.paper-texture {
+  background-image: radial-gradient(rgba(37, 32, 28, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Editorial clamp typography helpers */
+.text-hero {
+  font-size: clamp(2.5rem, 5.5vw, 4.75rem);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+}
+
+.text-section-title {
+  font-size: clamp(1.85rem, 3.2vw, 2.85rem);
+  line-height: 1.15;
+}
