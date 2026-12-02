@@ -63,6 +63,7 @@ export const BioPage: React.FC = () => {
                         <ResponsiveImage
                           assetKey={section.image}
                           alt={section.imageCaption || section.title}
+                          fit="contain"
                           className="h-full w-full"
                         />
                       </div>

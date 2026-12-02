@@ -66,7 +66,8 @@ export const MusicPlayer: React.FC<MusicPlayerProps> = ({
           <ResponsiveImage
             assetKey={album.coverImage}
             alt={`${album.title} cover`}
-            className="h-full w-full"
+            fit="contain"
+            className="h-full w-full bg-[#F4EFDF] p-2"
             priority
           />
         )}

@@ -10,6 +10,7 @@ interface ResponsiveImageProps {
   sizes?: string;
   priority?: boolean;
   preferOriginal?: boolean;
+  fit?: 'cover' | 'cover-top' | 'contain';
 }
 
 export const ResponsiveImage: React.FC<ResponsiveImageProps> = ({
@@ -20,6 +21,7 @@ export const ResponsiveImage: React.FC<ResponsiveImageProps> = ({
   sizes = '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw',
   priority = false,
   preferOriginal = false,
+  fit = 'cover-top',
 }) => {
   const [errored, setErrored] = useState(false);
   const asset = getImageAsset(assetKey);
@@ -48,7 +50,13 @@ export const ResponsiveImage: React.FC<ResponsiveImageProps> = ({
 
   const fallbackSrc = preferOriginal
     ? asset.original
-    : asset.large || asset.webp || asset.original;
+    : asset.master || asset.large || asset.webp || asset.original;
+
+  const fitClass = {
+    cover: 'object-cover object-center',
+    'cover-top': 'object-cover object-top',
+    contain: 'object-contain object-center',
+  }[fit];
 
   return (
     <picture className={cn('block overflow-hidden', className)}>
@@ -62,7 +70,7 @@ export const ResponsiveImage: React.FC<ResponsiveImageProps> = ({
         loading={priority ? 'eager' : 'lazy'}
         decoding={priority ? 'sync' : 'async'}
         onError={() => setErrored(true)}
-        className={cn('w-full h-full object-cover', imgClassName)}
+        className={cn('w-full h-full', fitClass, imgClassName)}
       />
     </picture>
   );

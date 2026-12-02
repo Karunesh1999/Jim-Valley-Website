@@ -20,13 +20,13 @@
       "width": 3840,
       "height": 2544
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-portraits-0.webp",
+      "avif": "/assets/optimized/avif/jim-valley-portraits-0.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-portraits-0.webp",
       "medium": "/assets/optimized/medium/jim-valley-portraits-0.webp",
-      "large": "/assets/optimized/large/jim-valley-portraits-0.webp",
-      "avif": "/assets/optimized/avif/jim-valley-portraits-0.avif"
+      "large": "/assets/optimized/large/jim-valley-portraits-0.webp"
     }
   },
   {
@@ -50,13 +50,13 @@
       "width": 3778,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-albums-1.webp",
+      "avif": "/assets/optimized/avif/jim-valley-albums-1.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-albums-1.webp",
       "medium": "/assets/optimized/medium/jim-valley-albums-1.webp",
-      "large": "/assets/optimized/large/jim-valley-albums-1.webp",
-      "avif": "/assets/optimized/avif/jim-valley-albums-1.avif"
+      "large": "/assets/optimized/large/jim-valley-albums-1.webp"
     }
   },
   {
@@ -80,13 +80,13 @@
       "width": 3840,
       "height": 2482
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-portraits-2.webp",
+      "avif": "/assets/optimized/avif/jim-valley-portraits-2.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-portraits-2.webp",
       "medium": "/assets/optimized/medium/jim-valley-portraits-2.webp",
-      "large": "/assets/optimized/large/jim-valley-portraits-2.webp",
-      "avif": "/assets/optimized/avif/jim-valley-portraits-2.avif"
+      "large": "/assets/optimized/large/jim-valley-portraits-2.webp"
     }
   },
   {
@@ -110,13 +110,13 @@
       "width": 2918,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-archival-3.webp",
+      "avif": "/assets/optimized/avif/jim-valley-archival-3.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-archival-3.webp",
       "medium": "/assets/optimized/medium/jim-valley-archival-3.webp",
-      "large": "/assets/optimized/large/jim-valley-archival-3.webp",
-      "avif": "/assets/optimized/avif/jim-valley-archival-3.avif"
+      "large": "/assets/optimized/large/jim-valley-archival-3.webp"
     }
   },
   {
@@ -140,13 +140,13 @@
       "width": 3840,
       "height": 2507
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-archival-4.webp",
+      "avif": "/assets/optimized/avif/jim-valley-archival-4.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-archival-4.webp",
       "medium": "/assets/optimized/medium/jim-valley-archival-4.webp",
-      "large": "/assets/optimized/large/jim-valley-archival-4.webp",
-      "avif": "/assets/optimized/avif/jim-valley-archival-4.avif"
+      "large": "/assets/optimized/large/jim-valley-archival-4.webp"
     }
   },
   {
@@ -170,13 +170,13 @@
       "width": 2646,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-archival-5.webp",
+      "avif": "/assets/optimized/avif/jim-valley-archival-5.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-archival-5.webp",
       "medium": "/assets/optimized/medium/jim-valley-archival-5.webp",
-      "large": "/assets/optimized/large/jim-valley-archival-5.webp",
-      "avif": "/assets/optimized/avif/jim-valley-archival-5.avif"
+      "large": "/assets/optimized/large/jim-valley-archival-5.webp"
     }
   },
   {
@@ -200,13 +200,13 @@
       "width": 3840,
       "height": 3149
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-archival-6.webp",
+      "avif": "/assets/optimized/avif/jim-valley-archival-6.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-archival-6.webp",
       "medium": "/assets/optimized/medium/jim-valley-archival-6.webp",
-      "large": "/assets/optimized/large/jim-valley-archival-6.webp",
-      "avif": "/assets/optimized/avif/jim-valley-archival-6.avif"
+      "large": "/assets/optimized/large/jim-valley-archival-6.webp"
     }
   },
   {
@@ -230,13 +230,13 @@
       "width": 3809,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-archival-7.webp",
+      "avif": "/assets/optimized/avif/jim-valley-archival-7.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-archival-7.webp",
       "medium": "/assets/optimized/medium/jim-valley-archival-7.webp",
-      "large": "/assets/optimized/large/jim-valley-archival-7.webp",
-      "avif": "/assets/optimized/avif/jim-valley-archival-7.avif"
+      "large": "/assets/optimized/large/jim-valley-archival-7.webp"
     }
   },
   {
@@ -260,13 +260,13 @@
       "width": 3840,
       "height": 2893
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-archival-8.webp",
+      "avif": "/assets/optimized/avif/jim-valley-archival-8.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-archival-8.webp",
       "medium": "/assets/optimized/medium/jim-valley-archival-8.webp",
-      "large": "/assets/optimized/large/jim-valley-archival-8.webp",
-      "avif": "/assets/optimized/avif/jim-valley-archival-8.avif"
+      "large": "/assets/optimized/large/jim-valley-archival-8.webp"
     }
   },
   {
@@ -290,13 +290,13 @@
       "width": 3780,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-archival-9.webp",
+      "avif": "/assets/optimized/avif/jim-valley-archival-9.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-archival-9.webp",
       "medium": "/assets/optimized/medium/jim-valley-archival-9.webp",
-      "large": "/assets/optimized/large/jim-valley-archival-9.webp",
-      "avif": "/assets/optimized/avif/jim-valley-archival-9.avif"
+      "large": "/assets/optimized/large/jim-valley-archival-9.webp"
     }
   },
   {
@@ -320,13 +320,13 @@
       "width": 2879,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-archival-10.webp",
+      "avif": "/assets/optimized/avif/jim-valley-archival-10.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-archival-10.webp",
       "medium": "/assets/optimized/medium/jim-valley-archival-10.webp",
-      "large": "/assets/optimized/large/jim-valley-archival-10.webp",
-      "avif": "/assets/optimized/avif/jim-valley-archival-10.avif"
+      "large": "/assets/optimized/large/jim-valley-archival-10.webp"
     }
   },
   {
@@ -350,13 +350,13 @@
       "width": 2412,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-archival-11.webp",
+      "avif": "/assets/optimized/avif/jim-valley-archival-11.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-archival-11.webp",
       "medium": "/assets/optimized/medium/jim-valley-archival-11.webp",
-      "large": "/assets/optimized/large/jim-valley-archival-11.webp",
-      "avif": "/assets/optimized/avif/jim-valley-archival-11.avif"
+      "large": "/assets/optimized/large/jim-valley-archival-11.webp"
     }
   },
   {
@@ -380,13 +380,13 @@
       "width": 3840,
       "height": 2743
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-archival-12.webp",
+      "avif": "/assets/optimized/avif/jim-valley-archival-12.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-archival-12.webp",
       "medium": "/assets/optimized/medium/jim-valley-archival-12.webp",
-      "large": "/assets/optimized/large/jim-valley-archival-12.webp",
-      "avif": "/assets/optimized/avif/jim-valley-archival-12.avif"
+      "large": "/assets/optimized/large/jim-valley-archival-12.webp"
     }
   },
   {
@@ -410,13 +410,13 @@
       "width": 2534,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-archival-13.webp",
+      "avif": "/assets/optimized/avif/jim-valley-archival-13.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-archival-13.webp",
       "medium": "/assets/optimized/medium/jim-valley-archival-13.webp",
-      "large": "/assets/optimized/large/jim-valley-archival-13.webp",
-      "avif": "/assets/optimized/avif/jim-valley-archival-13.avif"
+      "large": "/assets/optimized/large/jim-valley-archival-13.webp"
     }
   },
   {
@@ -437,10 +437,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-archival-14.webp",
+      "avif": "/assets/optimized/avif/jim-valley-archival-14.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-archival-14.webp",
       "medium": "/assets/optimized/medium/jim-valley-archival-14.webp",
       "large": "/assets/optimized/large/jim-valley-archival-14.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/jim-valley-archival-14.webp",
+    "upscaledDimensions": {
+      "width": 2970,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "jim-valley-band-15",
@@ -463,13 +470,13 @@
       "width": 3840,
       "height": 2575
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-band-15.webp",
+      "avif": "/assets/optimized/avif/jim-valley-band-15.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-band-15.webp",
       "medium": "/assets/optimized/medium/jim-valley-band-15.webp",
-      "large": "/assets/optimized/large/jim-valley-band-15.webp",
-      "avif": "/assets/optimized/avif/jim-valley-band-15.avif"
+      "large": "/assets/optimized/large/jim-valley-band-15.webp"
     }
   },
   {
@@ -493,13 +500,13 @@
       "width": 3840,
       "height": 2779
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-band-16.webp",
+      "avif": "/assets/optimized/avif/jim-valley-band-16.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-band-16.webp",
       "medium": "/assets/optimized/medium/jim-valley-band-16.webp",
-      "large": "/assets/optimized/large/jim-valley-band-16.webp",
-      "avif": "/assets/optimized/avif/jim-valley-band-16.avif"
+      "large": "/assets/optimized/large/jim-valley-band-16.webp"
     }
   },
   {
@@ -523,13 +530,13 @@
       "width": 3840,
       "height": 1766
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-band-17.webp",
+      "avif": "/assets/optimized/avif/jim-valley-band-17.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-band-17.webp",
       "medium": "/assets/optimized/medium/jim-valley-band-17.webp",
-      "large": "/assets/optimized/large/jim-valley-band-17.webp",
-      "avif": "/assets/optimized/avif/jim-valley-band-17.avif"
+      "large": "/assets/optimized/large/jim-valley-band-17.webp"
     }
   },
   {
@@ -553,13 +560,13 @@
       "width": 2733,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-archival-18.webp",
+      "avif": "/assets/optimized/avif/jim-valley-archival-18.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-archival-18.webp",
       "medium": "/assets/optimized/medium/jim-valley-archival-18.webp",
-      "large": "/assets/optimized/large/jim-valley-archival-18.webp",
-      "avif": "/assets/optimized/avif/jim-valley-archival-18.avif"
+      "large": "/assets/optimized/large/jim-valley-archival-18.webp"
     }
   },
   {
@@ -583,13 +590,13 @@
       "width": 3775,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-albums-19.webp",
+      "avif": "/assets/optimized/avif/jim-valley-albums-19.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-albums-19.webp",
       "medium": "/assets/optimized/medium/jim-valley-albums-19.webp",
-      "large": "/assets/optimized/large/jim-valley-albums-19.webp",
-      "avif": "/assets/optimized/avif/jim-valley-albums-19.avif"
+      "large": "/assets/optimized/large/jim-valley-albums-19.webp"
     }
   },
   {
@@ -613,13 +620,13 @@
       "width": 3686,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-albums-20.webp",
+      "avif": "/assets/optimized/avif/jim-valley-albums-20.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-albums-20.webp",
       "medium": "/assets/optimized/medium/jim-valley-albums-20.webp",
-      "large": "/assets/optimized/large/jim-valley-albums-20.webp",
-      "avif": "/assets/optimized/avif/jim-valley-albums-20.avif"
+      "large": "/assets/optimized/large/jim-valley-albums-20.webp"
     }
   },
   {
@@ -643,13 +650,13 @@
       "width": 3840,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-albums-21.webp",
+      "avif": "/assets/optimized/avif/jim-valley-albums-21.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-albums-21.webp",
       "medium": "/assets/optimized/medium/jim-valley-albums-21.webp",
-      "large": "/assets/optimized/large/jim-valley-albums-21.webp",
-      "avif": "/assets/optimized/avif/jim-valley-albums-21.avif"
+      "large": "/assets/optimized/large/jim-valley-albums-21.webp"
     }
   },
   {
@@ -673,13 +680,13 @@
       "width": 3840,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-albums-22.webp",
+      "avif": "/assets/optimized/avif/jim-valley-albums-22.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-albums-22.webp",
       "medium": "/assets/optimized/medium/jim-valley-albums-22.webp",
-      "large": "/assets/optimized/large/jim-valley-albums-22.webp",
-      "avif": "/assets/optimized/avif/jim-valley-albums-22.avif"
+      "large": "/assets/optimized/large/jim-valley-albums-22.webp"
     }
   },
   {
@@ -703,13 +710,13 @@
       "width": 3840,
       "height": 3789
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-albums-23.webp",
+      "avif": "/assets/optimized/avif/jim-valley-albums-23.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-albums-23.webp",
       "medium": "/assets/optimized/medium/jim-valley-albums-23.webp",
-      "large": "/assets/optimized/large/jim-valley-albums-23.webp",
-      "avif": "/assets/optimized/avif/jim-valley-albums-23.avif"
+      "large": "/assets/optimized/large/jim-valley-albums-23.webp"
     }
   },
   {
@@ -733,13 +740,13 @@
       "width": 3840,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-albums-24.webp",
+      "avif": "/assets/optimized/avif/jim-valley-albums-24.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-albums-24.webp",
       "medium": "/assets/optimized/medium/jim-valley-albums-24.webp",
-      "large": "/assets/optimized/large/jim-valley-albums-24.webp",
-      "avif": "/assets/optimized/avif/jim-valley-albums-24.avif"
+      "large": "/assets/optimized/large/jim-valley-albums-24.webp"
     }
   },
   {
@@ -763,13 +770,13 @@
       "width": 3752,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-albums-25.webp",
+      "avif": "/assets/optimized/avif/jim-valley-albums-25.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-albums-25.webp",
       "medium": "/assets/optimized/medium/jim-valley-albums-25.webp",
-      "large": "/assets/optimized/large/jim-valley-albums-25.webp",
-      "avif": "/assets/optimized/avif/jim-valley-albums-25.avif"
+      "large": "/assets/optimized/large/jim-valley-albums-25.webp"
     }
   },
   {
@@ -790,10 +797,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-gallery-26.webp",
+      "avif": "/assets/optimized/avif/jim-valley-gallery-26.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-gallery-26.webp",
       "medium": "/assets/optimized/medium/jim-valley-gallery-26.webp",
       "large": "/assets/optimized/large/jim-valley-gallery-26.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/jim-valley-gallery-26.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3787
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "jim-valley-albums-27",
@@ -816,13 +830,13 @@
       "width": 3765,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-albums-27.webp",
+      "avif": "/assets/optimized/avif/jim-valley-albums-27.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-albums-27.webp",
       "medium": "/assets/optimized/medium/jim-valley-albums-27.webp",
-      "large": "/assets/optimized/large/jim-valley-albums-27.webp",
-      "avif": "/assets/optimized/avif/jim-valley-albums-27.avif"
+      "large": "/assets/optimized/large/jim-valley-albums-27.webp"
     }
   },
   {
@@ -861,13 +875,13 @@
       "width": 3779,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-albums-29.webp",
+      "avif": "/assets/optimized/avif/jim-valley-albums-29.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-albums-29.webp",
       "medium": "/assets/optimized/medium/jim-valley-albums-29.webp",
-      "large": "/assets/optimized/large/jim-valley-albums-29.webp",
-      "avif": "/assets/optimized/avif/jim-valley-albums-29.avif"
+      "large": "/assets/optimized/large/jim-valley-albums-29.webp"
     }
   },
   {
@@ -891,13 +905,13 @@
       "width": 3824,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-portraits-30.webp",
+      "avif": "/assets/optimized/avif/jim-valley-portraits-30.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-portraits-30.webp",
       "medium": "/assets/optimized/medium/jim-valley-portraits-30.webp",
-      "large": "/assets/optimized/large/jim-valley-portraits-30.webp",
-      "avif": "/assets/optimized/avif/jim-valley-portraits-30.avif"
+      "large": "/assets/optimized/large/jim-valley-portraits-30.webp"
     }
   },
   {
@@ -921,13 +935,13 @@
       "width": 3840,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-albums-31.webp",
+      "avif": "/assets/optimized/avif/jim-valley-albums-31.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-albums-31.webp",
       "medium": "/assets/optimized/medium/jim-valley-albums-31.webp",
-      "large": "/assets/optimized/large/jim-valley-albums-31.webp",
-      "avif": "/assets/optimized/avif/jim-valley-albums-31.avif"
+      "large": "/assets/optimized/large/jim-valley-albums-31.webp"
     }
   },
   {
@@ -951,13 +965,13 @@
       "width": 3840,
       "height": 1904
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-albums-32.webp",
+      "avif": "/assets/optimized/avif/jim-valley-albums-32.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-albums-32.webp",
       "medium": "/assets/optimized/medium/jim-valley-albums-32.webp",
-      "large": "/assets/optimized/large/jim-valley-albums-32.webp",
-      "avif": "/assets/optimized/avif/jim-valley-albums-32.avif"
+      "large": "/assets/optimized/large/jim-valley-albums-32.webp"
     }
   },
   {
@@ -981,13 +995,13 @@
       "width": 3840,
       "height": 3278
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-albums-33.webp",
+      "avif": "/assets/optimized/avif/jim-valley-albums-33.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-albums-33.webp",
       "medium": "/assets/optimized/medium/jim-valley-albums-33.webp",
-      "large": "/assets/optimized/large/jim-valley-albums-33.webp",
-      "avif": "/assets/optimized/avif/jim-valley-albums-33.avif"
+      "large": "/assets/optimized/large/jim-valley-albums-33.webp"
     }
   },
   {
@@ -1011,13 +1025,13 @@
       "width": 2790,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/jim-valley-albums-34.webp",
+      "avif": "/assets/optimized/avif/jim-valley-albums-34.avif",
       "thumbnail": "/assets/optimized/thumbnails/jim-valley-albums-34.webp",
       "medium": "/assets/optimized/medium/jim-valley-albums-34.webp",
-      "large": "/assets/optimized/large/jim-valley-albums-34.webp",
-      "avif": "/assets/optimized/avif/jim-valley-albums-34.avif"
+      "large": "/assets/optimized/large/jim-valley-albums-34.webp"
     }
   },
   {
@@ -1038,10 +1052,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-35.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-35.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-35.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-35.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-35.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-35.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 516
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-36",
@@ -1084,10 +1105,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-37.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-37.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-37.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-37.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-37.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-37.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 916
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-books-38",
@@ -1107,10 +1135,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-books-38.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-books-38.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-books-38.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-books-38.webp",
       "large": "/assets/optimized/large/rainbow-planet-books-38.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-books-38.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-branding-39",
@@ -1130,10 +1165,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-39.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-39.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-39.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-39.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-39.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-39.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 516
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-branding-40",
@@ -1153,10 +1195,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-40.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-40.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-40.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-40.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-40.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-40.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-41",
@@ -1176,10 +1225,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-41.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-41.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-41.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-41.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-41.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-41.webp",
+    "upscaledDimensions": {
+      "width": 3205,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-travelogue-42",
@@ -1202,13 +1258,13 @@
       "width": 2204,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-travelogue-42.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-travelogue-42.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-travelogue-42.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-travelogue-42.webp",
-      "large": "/assets/optimized/large/rainbow-planet-travelogue-42.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-travelogue-42.avif"
+      "large": "/assets/optimized/large/rainbow-planet-travelogue-42.webp"
     }
   },
   {
@@ -1229,10 +1285,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-43.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-43.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-43.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-43.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-43.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-43.webp",
+    "upscaledDimensions": {
+      "width": 3080,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-branding-44",
@@ -1252,10 +1315,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-44.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-44.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-44.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-44.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-44.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-44.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-45",
@@ -1328,10 +1398,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-48.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-48.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-48.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-48.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-48.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-48.webp",
+    "upscaledDimensions": {
+      "width": 2547,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-pdfs-49",
@@ -1396,10 +1473,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-52.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-52.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-52.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-52.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-52.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-52.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-53",
@@ -1419,10 +1503,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-53.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-53.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-53.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-53.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-53.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-53.webp",
+    "upscaledDimensions": {
+      "width": 3650,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-54",
@@ -1442,10 +1533,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-54.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-54.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-54.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-54.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-54.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-54.webp",
+    "upscaledDimensions": {
+      "width": 3186,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-55",
@@ -1465,10 +1563,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-55.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-55.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-55.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-55.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-55.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-55.webp",
+    "upscaledDimensions": {
+      "width": 2918,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-56",
@@ -1488,10 +1593,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-56.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-56.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-56.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-56.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-56.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-56.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3264
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-57",
@@ -1511,10 +1623,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-57.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-57.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-57.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-57.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-57.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-57.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3149
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-58",
@@ -1534,10 +1653,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-58.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-58.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-58.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-58.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-58.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-58.webp",
+    "upscaledDimensions": {
+      "width": 3591,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-59",
@@ -1557,10 +1683,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-59.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-59.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-59.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-59.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-59.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-59.webp",
+    "upscaledDimensions": {
+      "width": 2798,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-garden-60",
@@ -1583,13 +1716,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-garden-60.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-garden-60.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-garden-60.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-garden-60.webp",
-      "large": "/assets/optimized/large/rainbow-planet-garden-60.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-garden-60.avif"
+      "large": "/assets/optimized/large/rainbow-planet-garden-60.webp"
     }
   },
   {
@@ -1610,10 +1743,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-61.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-61.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-61.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-61.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-61.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-61.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-workshops-62",
@@ -1636,13 +1776,13 @@
       "width": 3840,
       "height": 2740
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-workshops-62.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-workshops-62.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-workshops-62.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-workshops-62.webp",
-      "large": "/assets/optimized/large/rainbow-planet-workshops-62.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-workshops-62.avif"
+      "large": "/assets/optimized/large/rainbow-planet-workshops-62.webp"
     }
   },
   {
@@ -1663,10 +1803,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-63.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-63.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-63.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-63.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-63.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-63.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-workshops-64",
@@ -1689,13 +1836,13 @@
       "width": 3840,
       "height": 2362
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-workshops-64.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-workshops-64.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-workshops-64.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-workshops-64.webp",
-      "large": "/assets/optimized/large/rainbow-planet-workshops-64.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-workshops-64.avif"
+      "large": "/assets/optimized/large/rainbow-planet-workshops-64.webp"
     }
   },
   {
@@ -1719,13 +1866,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-assemblies-65.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-assemblies-65.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-assemblies-65.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-assemblies-65.webp",
-      "large": "/assets/optimized/large/rainbow-planet-assemblies-65.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-assemblies-65.avif"
+      "large": "/assets/optimized/large/rainbow-planet-assemblies-65.webp"
     }
   },
   {
@@ -1749,13 +1896,13 @@
       "width": 2496,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-assemblies-66.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-assemblies-66.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-assemblies-66.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-assemblies-66.webp",
-      "large": "/assets/optimized/large/rainbow-planet-assemblies-66.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-assemblies-66.avif"
+      "large": "/assets/optimized/large/rainbow-planet-assemblies-66.webp"
     }
   },
   {
@@ -1779,13 +1926,13 @@
       "width": 3840,
       "height": 2563
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-assemblies-67.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-assemblies-67.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-assemblies-67.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-assemblies-67.webp",
-      "large": "/assets/optimized/large/rainbow-planet-assemblies-67.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-assemblies-67.avif"
+      "large": "/assets/optimized/large/rainbow-planet-assemblies-67.webp"
     }
   },
   {
@@ -1809,13 +1956,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-workshops-68.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-workshops-68.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-workshops-68.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-workshops-68.webp",
-      "large": "/assets/optimized/large/rainbow-planet-workshops-68.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-workshops-68.avif"
+      "large": "/assets/optimized/large/rainbow-planet-workshops-68.webp"
     }
   },
   {
@@ -1839,13 +1986,13 @@
       "width": 3840,
       "height": 2880
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-workshops-69.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-workshops-69.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-workshops-69.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-workshops-69.webp",
-      "large": "/assets/optimized/large/rainbow-planet-workshops-69.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-workshops-69.avif"
+      "large": "/assets/optimized/large/rainbow-planet-workshops-69.webp"
     }
   },
   {
@@ -1869,13 +2016,13 @@
       "width": 3840,
       "height": 2491
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-books-70.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-books-70.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-books-70.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-books-70.webp",
-      "large": "/assets/optimized/large/rainbow-planet-books-70.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-books-70.avif"
+      "large": "/assets/optimized/large/rainbow-planet-books-70.webp"
     }
   },
   {
@@ -1911,10 +2058,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-72.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-72.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-72.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-72.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-72.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-72.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-school-73",
@@ -1937,13 +2091,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-school-73.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-school-73.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-school-73.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-school-73.webp",
-      "large": "/assets/optimized/large/rainbow-planet-school-73.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-school-73.avif"
+      "large": "/assets/optimized/large/rainbow-planet-school-73.webp"
     }
   },
   {
@@ -1967,13 +2121,13 @@
       "width": 3840,
       "height": 2554
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-school-74.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-school-74.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-school-74.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-school-74.webp",
-      "large": "/assets/optimized/large/rainbow-planet-school-74.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-school-74.avif"
+      "large": "/assets/optimized/large/rainbow-planet-school-74.webp"
     }
   },
   {
@@ -1997,13 +2151,13 @@
       "width": 3840,
       "height": 2563
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-school-75.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-school-75.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-school-75.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-school-75.webp",
-      "large": "/assets/optimized/large/rainbow-planet-school-75.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-school-75.avif"
+      "large": "/assets/optimized/large/rainbow-planet-school-75.webp"
     }
   },
   {
@@ -2027,13 +2181,13 @@
       "width": 3840,
       "height": 2563
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-school-76.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-school-76.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-school-76.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-school-76.webp",
-      "large": "/assets/optimized/large/rainbow-planet-school-76.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-school-76.avif"
+      "large": "/assets/optimized/large/rainbow-planet-school-76.webp"
     }
   },
   {
@@ -2057,13 +2211,13 @@
       "width": 2502,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-assemblies-77.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-assemblies-77.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-assemblies-77.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-assemblies-77.webp",
-      "large": "/assets/optimized/large/rainbow-planet-assemblies-77.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-assemblies-77.avif"
+      "large": "/assets/optimized/large/rainbow-planet-assemblies-77.webp"
     }
   },
   {
@@ -2087,13 +2241,13 @@
       "width": 3840,
       "height": 3197
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-school-78.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-school-78.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-school-78.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-school-78.webp",
-      "large": "/assets/optimized/large/rainbow-planet-school-78.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-school-78.avif"
+      "large": "/assets/optimized/large/rainbow-planet-school-78.webp"
     }
   },
   {
@@ -2114,10 +2268,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-79.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-79.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-79.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-79.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-79.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-79.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-workshops-80",
@@ -2140,13 +2301,13 @@
       "width": 3840,
       "height": 1683
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-workshops-80.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-workshops-80.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-workshops-80.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-workshops-80.webp",
-      "large": "/assets/optimized/large/rainbow-planet-workshops-80.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-workshops-80.avif"
+      "large": "/assets/optimized/large/rainbow-planet-workshops-80.webp"
     }
   },
   {
@@ -2167,10 +2328,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-teachers-81.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-teachers-81.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-teachers-81.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-teachers-81.webp",
       "large": "/assets/optimized/large/rainbow-planet-teachers-81.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-teachers-81.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-cds-82",
@@ -2190,10 +2358,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-82.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-82.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-82.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-82.webp",
       "large": "/assets/optimized/large/rainbow-planet-cds-82.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-cds-82.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-cds-83",
@@ -2213,10 +2388,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-83.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-83.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-83.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-83.webp",
       "large": "/assets/optimized/large/rainbow-planet-cds-83.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-cds-83.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3786
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-cds-84",
@@ -2236,10 +2418,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-84.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-84.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-84.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-84.webp",
       "large": "/assets/optimized/large/rainbow-planet-cds-84.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-cds-84.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-cds-85",
@@ -2259,10 +2448,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-85.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-85.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-85.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-85.webp",
       "large": "/assets/optimized/large/rainbow-planet-cds-85.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-cds-85.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3786
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-cds-86",
@@ -2282,10 +2478,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-86.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-86.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-86.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-86.webp",
       "large": "/assets/optimized/large/rainbow-planet-cds-86.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-cds-86.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3786
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-cds-87",
@@ -2305,10 +2508,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-87.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-87.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-87.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-87.webp",
       "large": "/assets/optimized/large/rainbow-planet-cds-87.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-cds-87.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-cds-88",
@@ -2328,10 +2538,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-88.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-88.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-88.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-88.webp",
       "large": "/assets/optimized/large/rainbow-planet-cds-88.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-cds-88.webp",
+    "upscaledDimensions": {
+      "width": 3786,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-pdfs-89",
@@ -2366,10 +2583,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-teachers-90.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-teachers-90.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-teachers-90.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-teachers-90.webp",
       "large": "/assets/optimized/large/rainbow-planet-teachers-90.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-teachers-90.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-cds-91",
@@ -2389,10 +2613,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-91.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-91.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-91.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-91.webp",
       "large": "/assets/optimized/large/rainbow-planet-cds-91.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-cds-91.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-teachers-92",
@@ -2412,10 +2643,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-teachers-92.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-teachers-92.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-teachers-92.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-teachers-92.webp",
       "large": "/assets/optimized/large/rainbow-planet-teachers-92.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-teachers-92.webp",
+    "upscaledDimensions": {
+      "width": 2982,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-teachers-93",
@@ -2435,10 +2673,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-teachers-93.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-teachers-93.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-teachers-93.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-teachers-93.webp",
       "large": "/assets/optimized/large/rainbow-planet-teachers-93.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-teachers-93.webp",
+    "upscaledDimensions": {
+      "width": 3145,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-teachers-94",
@@ -2458,10 +2703,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-teachers-94.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-teachers-94.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-teachers-94.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-teachers-94.webp",
       "large": "/assets/optimized/large/rainbow-planet-teachers-94.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-teachers-94.webp",
+    "upscaledDimensions": {
+      "width": 2768,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-pdfs-95",
@@ -2496,10 +2748,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-teachers-96.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-teachers-96.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-teachers-96.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-teachers-96.webp",
       "large": "/assets/optimized/large/rainbow-planet-teachers-96.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-teachers-96.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2967
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-teachers-97",
@@ -2519,10 +2778,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-teachers-97.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-teachers-97.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-teachers-97.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-teachers-97.webp",
       "large": "/assets/optimized/large/rainbow-planet-teachers-97.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-teachers-97.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-98",
@@ -2542,10 +2808,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-98.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-98.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-98.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-98.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-98.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-98.webp",
+    "upscaledDimensions": {
+      "width": 3139,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-posters-99",
@@ -2568,13 +2841,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-posters-99.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-posters-99.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-posters-99.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-posters-99.webp",
-      "large": "/assets/optimized/large/rainbow-planet-posters-99.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-posters-99.avif"
+      "large": "/assets/optimized/large/rainbow-planet-posters-99.webp"
     }
   },
   {
@@ -2598,13 +2871,13 @@
       "width": 3840,
       "height": 2880
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-posters-100.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-posters-100.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-posters-100.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-posters-100.webp",
-      "large": "/assets/optimized/large/rainbow-planet-posters-100.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-posters-100.avif"
+      "large": "/assets/optimized/large/rainbow-planet-posters-100.webp"
     }
   },
   {
@@ -2628,13 +2901,13 @@
       "width": 3840,
       "height": 3546
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-posters-101.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-posters-101.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-posters-101.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-posters-101.webp",
-      "large": "/assets/optimized/large/rainbow-planet-posters-101.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-posters-101.avif"
+      "large": "/assets/optimized/large/rainbow-planet-posters-101.webp"
     }
   },
   {
@@ -2658,13 +2931,13 @@
       "width": 3840,
       "height": 3674
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-posters-102.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-posters-102.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-posters-102.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-posters-102.webp",
-      "large": "/assets/optimized/large/rainbow-planet-posters-102.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-posters-102.avif"
+      "large": "/assets/optimized/large/rainbow-planet-posters-102.webp"
     }
   },
   {
@@ -2688,13 +2961,13 @@
       "width": 3840,
       "height": 2560
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-posters-103.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-posters-103.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-posters-103.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-posters-103.webp",
-      "large": "/assets/optimized/large/rainbow-planet-posters-103.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-posters-103.avif"
+      "large": "/assets/optimized/large/rainbow-planet-posters-103.webp"
     }
   },
   {
@@ -2718,13 +2991,13 @@
       "width": 3840,
       "height": 2547
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-posters-104.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-posters-104.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-posters-104.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-posters-104.webp",
-      "large": "/assets/optimized/large/rainbow-planet-posters-104.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-posters-104.avif"
+      "large": "/assets/optimized/large/rainbow-planet-posters-104.webp"
     }
   },
   {
@@ -2748,13 +3021,13 @@
       "width": 3840,
       "height": 2483
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-posters-105.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-posters-105.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-posters-105.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-posters-105.webp",
-      "large": "/assets/optimized/large/rainbow-planet-posters-105.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-posters-105.avif"
+      "large": "/assets/optimized/large/rainbow-planet-posters-105.webp"
     }
   },
   {
@@ -2778,13 +3051,13 @@
       "width": 3840,
       "height": 1894
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-posters-106.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-posters-106.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-posters-106.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-posters-106.webp",
-      "large": "/assets/optimized/large/rainbow-planet-posters-106.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-posters-106.avif"
+      "large": "/assets/optimized/large/rainbow-planet-posters-106.webp"
     }
   },
   {
@@ -2805,10 +3078,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-teachers-107.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-teachers-107.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-teachers-107.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-teachers-107.webp",
       "large": "/assets/optimized/large/rainbow-planet-teachers-107.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-teachers-107.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-school-108",
@@ -2831,13 +3111,13 @@
       "width": 3779,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-school-108.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-school-108.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-school-108.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-school-108.webp",
-      "large": "/assets/optimized/large/rainbow-planet-school-108.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-school-108.avif"
+      "large": "/assets/optimized/large/rainbow-planet-school-108.webp"
     }
   },
   {
@@ -2858,10 +3138,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-art-109.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-art-109.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-art-109.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-art-109.webp",
       "large": "/assets/optimized/large/rainbow-planet-art-109.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-art-109.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-art-110",
@@ -2881,10 +3168,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-art-110.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-art-110.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-art-110.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-art-110.webp",
       "large": "/assets/optimized/large/rainbow-planet-art-110.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-art-110.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2477
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-art-111",
@@ -2904,10 +3198,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-art-111.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-art-111.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-art-111.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-art-111.webp",
       "large": "/assets/optimized/large/rainbow-planet-art-111.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-art-111.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-art-112",
@@ -2927,10 +3228,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-art-112.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-art-112.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-art-112.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-art-112.webp",
       "large": "/assets/optimized/large/rainbow-planet-art-112.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-art-112.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2560
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-art-113",
@@ -2950,10 +3258,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-art-113.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-art-113.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-art-113.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-art-113.webp",
       "large": "/assets/optimized/large/rainbow-planet-art-113.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-art-113.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2573
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-art-114",
@@ -2973,10 +3288,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-art-114.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-art-114.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-art-114.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-art-114.webp",
       "large": "/assets/optimized/large/rainbow-planet-art-114.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-art-114.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2522
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-posters-115",
@@ -2999,13 +3321,13 @@
       "width": 3840,
       "height": 2560
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-posters-115.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-posters-115.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-posters-115.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-posters-115.webp",
-      "large": "/assets/optimized/large/rainbow-planet-posters-115.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-posters-115.avif"
+      "large": "/assets/optimized/large/rainbow-planet-posters-115.webp"
     }
   },
   {
@@ -3026,10 +3348,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-art-116.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-art-116.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-art-116.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-art-116.webp",
       "large": "/assets/optimized/large/rainbow-planet-art-116.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-art-116.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2355
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-art-117",
@@ -3049,10 +3378,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-art-117.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-art-117.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-art-117.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-art-117.webp",
       "large": "/assets/optimized/large/rainbow-planet-art-117.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-art-117.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2509
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-art-118",
@@ -3072,10 +3408,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-art-118.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-art-118.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-art-118.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-art-118.webp",
       "large": "/assets/optimized/large/rainbow-planet-art-118.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-art-118.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2778
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-art-119",
@@ -3095,10 +3438,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-art-119.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-art-119.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-art-119.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-art-119.webp",
       "large": "/assets/optimized/large/rainbow-planet-art-119.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-art-119.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2598
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-art-120",
@@ -3118,10 +3468,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-art-120.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-art-120.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-art-120.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-art-120.webp",
       "large": "/assets/optimized/large/rainbow-planet-art-120.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-art-120.webp",
+    "upscaledDimensions": {
+      "width": 3130,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-art-121",
@@ -3141,10 +3498,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-art-121.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-art-121.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-art-121.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-art-121.webp",
       "large": "/assets/optimized/large/rainbow-planet-art-121.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-art-121.webp",
+    "upscaledDimensions": {
+      "width": 3182,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-art-122",
@@ -3164,10 +3528,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-art-122.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-art-122.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-art-122.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-art-122.webp",
       "large": "/assets/optimized/large/rainbow-planet-art-122.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-art-122.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-assemblies-123",
@@ -3190,13 +3561,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-assemblies-123.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-assemblies-123.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-assemblies-123.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-assemblies-123.webp",
-      "large": "/assets/optimized/large/rainbow-planet-assemblies-123.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-assemblies-123.avif"
+      "large": "/assets/optimized/large/rainbow-planet-assemblies-123.webp"
     }
   },
   {
@@ -3220,13 +3591,13 @@
       "width": 3594,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-workshops-124.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-workshops-124.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-workshops-124.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-workshops-124.webp",
-      "large": "/assets/optimized/large/rainbow-planet-workshops-124.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-workshops-124.avif"
+      "large": "/assets/optimized/large/rainbow-planet-workshops-124.webp"
     }
   },
   {
@@ -3247,10 +3618,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-125.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-125.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-125.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-125.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-125.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-125.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-branding-126",
@@ -3270,10 +3648,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-126.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-126.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-126.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-126.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-126.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-126.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-travelogue-127",
@@ -3296,13 +3681,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-travelogue-127.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-travelogue-127.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-travelogue-127.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-travelogue-127.webp",
-      "large": "/assets/optimized/large/rainbow-planet-travelogue-127.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-travelogue-127.avif"
+      "large": "/assets/optimized/large/rainbow-planet-travelogue-127.webp"
     }
   },
   {
@@ -3326,13 +3711,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-128.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-128.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-128.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-128.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-128.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-128.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-128.webp"
     }
   },
   {
@@ -3353,10 +3738,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-129.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-129.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-129.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-129.webp",
       "large": "/assets/optimized/large/rainbow-planet-cds-129.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-cds-129.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3786
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-dvds-130",
@@ -3379,13 +3771,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-dvds-130.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-dvds-130.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-dvds-130.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-dvds-130.webp",
-      "large": "/assets/optimized/large/rainbow-planet-dvds-130.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-dvds-130.avif"
+      "large": "/assets/optimized/large/rainbow-planet-dvds-130.webp"
     }
   },
   {
@@ -3409,13 +3801,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-books-131.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-books-131.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-books-131.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-books-131.webp",
-      "large": "/assets/optimized/large/rainbow-planet-books-131.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-books-131.avif"
+      "large": "/assets/optimized/large/rainbow-planet-books-131.webp"
     }
   },
   {
@@ -3439,13 +3831,13 @@
       "width": 3840,
       "height": 1882
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-books-132.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-books-132.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-books-132.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-books-132.webp",
-      "large": "/assets/optimized/large/rainbow-planet-books-132.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-books-132.avif"
+      "large": "/assets/optimized/large/rainbow-planet-books-132.webp"
     }
   },
   {
@@ -3469,13 +3861,13 @@
       "width": 2727,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-books-133.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-books-133.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-books-133.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-books-133.webp",
-      "large": "/assets/optimized/large/rainbow-planet-books-133.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-books-133.avif"
+      "large": "/assets/optimized/large/rainbow-planet-books-133.webp"
     }
   },
   {
@@ -3496,10 +3888,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-134.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-134.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-134.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-134.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-134.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-134.webp",
+    "upscaledDimensions": {
+      "width": 3388,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-135",
@@ -3519,10 +3918,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-135.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-135.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-135.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-135.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-135.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-135.webp",
+    "upscaledDimensions": {
+      "width": 2796,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-136",
@@ -3542,10 +3948,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-136.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-136.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-136.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-136.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-136.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-136.webp",
+    "upscaledDimensions": {
+      "width": 2748,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-137",
@@ -3565,10 +3978,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-137.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-137.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-137.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-137.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-137.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-137.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2400
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-branding-138",
@@ -3588,10 +4008,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-138.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-138.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-138.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-138.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-138.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-138.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-139",
@@ -3611,10 +4038,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-139.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-139.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-139.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-139.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-139.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-139.webp",
+    "upscaledDimensions": {
+      "width": 3682,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-140",
@@ -3634,10 +4068,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-140.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-140.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-140.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-140.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-140.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-140.webp",
+    "upscaledDimensions": {
+      "width": 3786,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-branding-141",
@@ -3657,10 +4098,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-141.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-141.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-141.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-141.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-141.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-141.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-branding-142",
@@ -3680,10 +4128,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-142.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-142.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-142.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-142.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-142.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-142.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-branding-143",
@@ -3703,10 +4158,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-branding-143.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-branding-143.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-branding-143.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-branding-143.webp",
       "large": "/assets/optimized/large/rainbow-planet-branding-143.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-branding-143.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 448
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-144",
@@ -3726,10 +4188,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-144.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-144.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-144.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-144.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-144.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-144.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2787
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-145",
@@ -3749,10 +4218,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-145.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-145.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-145.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-145.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-145.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-145.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2501
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-cds-146",
@@ -3775,13 +4251,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-146.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-146.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-146.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-146.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-146.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-146.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-146.webp"
     }
   },
   {
@@ -3805,13 +4281,13 @@
       "width": 3793,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-147.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-147.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-147.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-147.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-147.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-147.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-147.webp"
     }
   },
   {
@@ -3835,13 +4311,13 @@
       "width": 3840,
       "height": 3686
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-148.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-148.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-148.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-148.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-148.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-148.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-148.webp"
     }
   },
   {
@@ -3892,10 +4368,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-151.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-151.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-151.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-151.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-151.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-151.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2509
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-152",
@@ -3915,10 +4398,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-152.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-152.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-152.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-152.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-152.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-152.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2390
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-153",
@@ -3938,10 +4428,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-153.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-153.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-153.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-153.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-153.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-153.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3025
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-154",
@@ -3961,10 +4458,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-154.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-154.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-154.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-154.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-154.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-154.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2212
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-155",
@@ -3984,10 +4488,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-155.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-155.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-155.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-155.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-155.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-155.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2717
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-156",
@@ -4007,10 +4518,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-156.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-156.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-156.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-156.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-156.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-156.webp",
+    "upscaledDimensions": {
+      "width": 2743,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-157",
@@ -4030,10 +4548,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-157.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-157.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-157.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-157.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-157.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-157.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3765
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-158",
@@ -4053,10 +4578,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-158.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-158.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-158.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-158.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-158.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-158.webp",
+    "upscaledDimensions": {
+      "width": 3418,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-159",
@@ -4076,10 +4608,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-159.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-159.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-159.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-159.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-159.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-159.webp",
+    "upscaledDimensions": {
+      "width": 2818,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-garden-160",
@@ -4102,13 +4641,13 @@
       "width": 3840,
       "height": 2560
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-garden-160.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-garden-160.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-garden-160.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-garden-160.webp",
-      "large": "/assets/optimized/large/rainbow-planet-garden-160.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-garden-160.avif"
+      "large": "/assets/optimized/large/rainbow-planet-garden-160.webp"
     }
   },
   {
@@ -4132,13 +4671,13 @@
       "width": 3840,
       "height": 2560
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-garden-161.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-garden-161.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-garden-161.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-garden-161.webp",
-      "large": "/assets/optimized/large/rainbow-planet-garden-161.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-garden-161.avif"
+      "large": "/assets/optimized/large/rainbow-planet-garden-161.webp"
     }
   },
   {
@@ -4162,13 +4701,13 @@
       "width": 3840,
       "height": 2560
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-garden-162.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-garden-162.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-garden-162.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-garden-162.webp",
-      "large": "/assets/optimized/large/rainbow-planet-garden-162.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-garden-162.avif"
+      "large": "/assets/optimized/large/rainbow-planet-garden-162.webp"
     }
   },
   {
@@ -4192,13 +4731,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-163.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-163.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-163.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-163.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-163.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-163.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-163.webp"
     }
   },
   {
@@ -4222,13 +4761,13 @@
       "width": 3840,
       "height": 3789
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-164.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-164.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-164.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-164.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-164.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-164.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-164.webp"
     }
   },
   {
@@ -4252,13 +4791,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-165.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-165.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-165.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-165.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-165.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-165.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-165.webp"
     }
   },
   {
@@ -4282,13 +4821,13 @@
       "width": 3840,
       "height": 3776
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-166.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-166.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-166.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-166.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-166.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-166.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-166.webp"
     }
   },
   {
@@ -4312,13 +4851,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-167.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-167.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-167.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-167.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-167.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-167.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-167.webp"
     }
   },
   {
@@ -4342,13 +4881,13 @@
       "width": 3840,
       "height": 3558
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-168.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-168.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-168.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-168.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-168.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-168.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-168.webp"
     }
   },
   {
@@ -4372,13 +4911,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-169.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-169.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-169.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-169.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-169.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-169.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-169.webp"
     }
   },
   {
@@ -4402,13 +4941,13 @@
       "width": 3369,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-170.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-170.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-170.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-170.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-170.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-170.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-170.webp"
     }
   },
   {
@@ -4432,13 +4971,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-171.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-171.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-171.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-171.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-171.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-171.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-171.webp"
     }
   },
   {
@@ -4462,13 +5001,13 @@
       "width": 3840,
       "height": 3786
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-172.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-172.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-172.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-172.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-172.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-172.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-172.webp"
     }
   },
   {
@@ -4492,13 +5031,13 @@
       "width": 3840,
       "height": 448
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-173.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-173.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-173.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-173.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-173.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-173.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-173.webp"
     }
   },
   {
@@ -4522,13 +5061,13 @@
       "width": 3802,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-174.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-174.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-174.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-174.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-174.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-174.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-174.webp"
     }
   },
   {
@@ -4552,13 +5091,13 @@
       "width": 3840,
       "height": 3699
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-cds-175.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-cds-175.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-cds-175.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-cds-175.webp",
-      "large": "/assets/optimized/large/rainbow-planet-cds-175.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-cds-175.avif"
+      "large": "/assets/optimized/large/rainbow-planet-cds-175.webp"
     }
   },
   {
@@ -4597,13 +5136,13 @@
       "width": 3840,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-garden-177.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-garden-177.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-garden-177.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-garden-177.webp",
-      "large": "/assets/optimized/large/rainbow-planet-garden-177.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-garden-177.avif"
+      "large": "/assets/optimized/large/rainbow-planet-garden-177.webp"
     }
   },
   {
@@ -4624,10 +5163,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-178.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-178.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-178.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-178.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-178.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-178.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 1035
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-coloring-pages-179",
@@ -4650,13 +5196,13 @@
       "width": 2924,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-coloring-pages-179.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-179.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-coloring-pages-179.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-coloring-pages-179.webp",
-      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-179.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-179.avif"
+      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-179.webp"
     }
   },
   {
@@ -4680,13 +5226,13 @@
       "width": 3840,
       "height": 2927
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-coloring-pages-180.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-180.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-coloring-pages-180.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-coloring-pages-180.webp",
-      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-180.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-180.avif"
+      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-180.webp"
     }
   },
   {
@@ -4707,10 +5253,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-181.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-181.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-181.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-181.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-181.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-181.webp",
+    "upscaledDimensions": {
+      "width": 3545,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-coloring-pages-182",
@@ -4733,13 +5286,13 @@
       "width": 3030,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-coloring-pages-182.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-182.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-coloring-pages-182.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-coloring-pages-182.webp",
-      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-182.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-182.avif"
+      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-182.webp"
     }
   },
   {
@@ -4760,10 +5313,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-183.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-183.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-183.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-183.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-183.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-183.webp",
+    "upscaledDimensions": {
+      "width": 2296,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-184",
@@ -4783,10 +5343,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-184.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-184.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-184.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-184.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-184.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-184.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 2682
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-185",
@@ -4806,10 +5373,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-185.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-185.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-185.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-185.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-185.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-185.webp",
+    "upscaledDimensions": {
+      "width": 2598,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-coloring-pages-186",
@@ -4832,13 +5406,13 @@
       "width": 2903,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-coloring-pages-186.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-186.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-coloring-pages-186.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-coloring-pages-186.webp",
-      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-186.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-186.avif"
+      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-186.webp"
     }
   },
   {
@@ -4862,13 +5436,13 @@
       "width": 3651,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-coloring-pages-187.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-187.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-coloring-pages-187.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-coloring-pages-187.webp",
-      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-187.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-187.avif"
+      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-187.webp"
     }
   },
   {
@@ -4892,13 +5466,13 @@
       "width": 3840,
       "height": 3291
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-coloring-pages-188.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-188.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-coloring-pages-188.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-coloring-pages-188.webp",
-      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-188.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-188.avif"
+      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-188.webp"
     }
   },
   {
@@ -4922,13 +5496,13 @@
       "width": 2980,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-coloring-pages-189.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-189.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-coloring-pages-189.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-coloring-pages-189.webp",
-      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-189.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-189.avif"
+      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-189.webp"
     }
   },
   {
@@ -4952,13 +5526,13 @@
       "width": 2983,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-coloring-pages-190.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-190.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-coloring-pages-190.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-coloring-pages-190.webp",
-      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-190.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-190.avif"
+      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-190.webp"
     }
   },
   {
@@ -4982,13 +5556,13 @@
       "width": 2860,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-coloring-pages-191.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-191.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-coloring-pages-191.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-coloring-pages-191.webp",
-      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-191.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-191.avif"
+      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-191.webp"
     }
   },
   {
@@ -5012,13 +5586,13 @@
       "width": 2987,
       "height": 3840
     },
-    "upscaleMethod": "sharp-lanczos3-4k-master (no local AI upscaler installed)",
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)",
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-coloring-pages-192.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-192.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-coloring-pages-192.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-coloring-pages-192.webp",
-      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-192.webp",
-      "avif": "/assets/optimized/avif/rainbow-planet-coloring-pages-192.avif"
+      "large": "/assets/optimized/large/rainbow-planet-coloring-pages-192.webp"
     }
   },
   {
@@ -5039,10 +5613,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-193.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-193.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-193.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-193.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-193.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-193.webp",
+    "upscaledDimensions": {
+      "width": 3005,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-194",
@@ -5062,10 +5643,17 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-194.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-194.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-194.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-194.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-194.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-194.webp",
+    "upscaledDimensions": {
+      "width": 3840,
+      "height": 3328
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   },
   {
     "id": "rainbow-planet-home-195",
@@ -5085,9 +5673,16 @@
     "aiUpscaled": false,
     "optimizedPaths": {
       "webp": "/assets/optimized/webp/rainbow-planet-home-195.webp",
+      "avif": "/assets/optimized/avif/rainbow-planet-home-195.avif",
       "thumbnail": "/assets/optimized/thumbnails/rainbow-planet-home-195.webp",
       "medium": "/assets/optimized/medium/rainbow-planet-home-195.webp",
       "large": "/assets/optimized/large/rainbow-planet-home-195.webp"
-    }
+    },
+    "upscaledPath": "/assets/optimized/master/rainbow-planet-home-195.webp",
+    "upscaledDimensions": {
+      "width": 3056,
+      "height": 3840
+    },
+    "upscaleMethod": "sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)"
   }
 ]

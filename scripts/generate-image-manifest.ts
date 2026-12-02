@@ -89,12 +89,27 @@ export interface ImageAssetEntry {
 
 export const IMAGE_REGISTRY: Record<string, ImageAssetEntry> = ${JSON.stringify(byFilename, null, 2)};
 
+function normalizeAssetKey(key: string): string {
+  return decodeURIComponent(key)
+    .toLowerCase()
+    .replace(/[^a-z0-9.]+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^-|-$/g, '');
+}
+
 export function getImageAsset(filenameOrKey: string): ImageAssetEntry | undefined {
   const lower = filenameOrKey.toLowerCase();
   if (IMAGE_REGISTRY[lower]) return IMAGE_REGISTRY[lower];
-  const foundKey = Object.keys(IMAGE_REGISTRY).find(
-    (k) => k.includes(lower) || IMAGE_REGISTRY[k].id.toLowerCase() === lower
-  );
+  const norm = normalizeAssetKey(filenameOrKey);
+  const foundKey = Object.keys(IMAGE_REGISTRY).find((k) => {
+    const kNorm = normalizeAssetKey(k);
+    return (
+      k.includes(lower) ||
+      kNorm === norm ||
+      kNorm.includes(norm) ||
+      IMAGE_REGISTRY[k].id.toLowerCase() === lower
+    );
+  });
   return foundKey ? IMAGE_REGISTRY[foundKey] : undefined;
 }
 

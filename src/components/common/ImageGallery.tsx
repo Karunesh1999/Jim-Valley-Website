@@ -36,10 +36,11 @@ export const ImageGallery: React.FC<{
             onClick={() => setSelected(item)}
             className="group relative overflow-hidden rounded-xl border border-[#DCD3BE] bg-[#FCFAF3] text-left shadow-sm transition-all hover:shadow-md hover:border-[#174B55] cursor-pointer"
           >
-            <div className="aspect-[4/3] w-full overflow-hidden bg-[#F4EFDF]">
+            <div className="aspect-[4/3] w-full overflow-hidden bg-[#F4EFDF] p-2">
               <ResponsiveImage
                 assetKey={item.image}
                 alt={item.title}
+                fit="contain"
                 className="h-full w-full"
                 imgClassName="transition-transform duration-300 group-hover:scale-105"
               />

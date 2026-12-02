@@ -53,7 +53,8 @@ export const AlbumDetailPage: React.FC = () => {
               <ResponsiveImage
                 assetKey={album.coverImage}
                 alt={`${album.title} front cover`}
-                className="aspect-square w-full rounded-xl"
+                fit="contain"
+                className="aspect-square w-full rounded-xl bg-[#F4EFDF]"
                 priority
               />
             </div>
@@ -62,7 +63,8 @@ export const AlbumDetailPage: React.FC = () => {
                 <ResponsiveImage
                   assetKey={album.backCoverImage}
                   alt={`${album.title} back cover`}
-                  className="aspect-square w-full rounded-lg"
+                  fit="contain"
+                  className="aspect-square w-full rounded-lg bg-[#F4EFDF]"
                 />
               </div>
             )}

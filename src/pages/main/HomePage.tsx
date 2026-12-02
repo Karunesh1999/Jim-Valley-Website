@@ -73,10 +73,11 @@ export const HomePage: React.FC = () => {
               className="lg:col-span-5"
             >
               <div className="relative mx-auto max-w-md rounded-2xl border-2 border-[#DCD3BE] bg-[#FCFAF3] p-4 shadow-xl">
-                <div className="aspect-square overflow-hidden rounded-xl bg-[#25201C]">
+                <div className="aspect-square overflow-hidden rounded-xl bg-[#F4EFDF]">
                   <ResponsiveImage
                     assetKey="jim-young-and-old.jpg"
                     alt="Jim Valley at the piano in 1979 and today"
+                    fit="contain"
                     className="h-full w-full"
                     priority
                   />
@@ -167,10 +168,11 @@ export const HomePage: React.FC = () => {
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <div className="mx-auto max-w-md overflow-hidden rounded-2xl border border-[#DCD3BE] shadow-lg bg-[#F4EFDF]">
+              <div className="mx-auto max-w-md overflow-hidden rounded-2xl border border-[#DCD3BE] shadow-lg bg-[#F4EFDF] p-2">
                 <ResponsiveImage
                   assetKey={newestAlbum.coverImage}
                   alt="Hidden Gems album cover"
+                  fit="contain"
                   className="aspect-square w-full"
                 />
               </div>

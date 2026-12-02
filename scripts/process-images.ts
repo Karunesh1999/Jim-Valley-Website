@@ -63,31 +63,13 @@ function detectAiUpscaler(): string | null {
   return null;
 }
 
-const HIGH_RES_CATEGORIES = new Set([
-  'portraits',
-  'albums',
-  'band',
-  'archival',
-  'biography',
-  'cds',
-  'dvds',
-  'books',
-  'posters',
-  'garden',
-  'workshops',
-  'assemblies',
-  'school',
-  'travelogue',
-  'coloring-pages',
-]);
-
 async function main() {
   const manifest: AssetRecord[] = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'));
   const aiCmd = detectAiUpscaler();
   console.log(
     aiCmd
       ? `Detected AI upscaler: ${aiCmd}`
-      : 'No local AI upscaler (Real-ESRGAN / SwinIR) detected. Using Sharp Lanczos3 resampling for high-res masters and WebP/AVIF derivatives. aiUpscaled will be marked false.'
+      : 'No local AI upscaler (Real-ESRGAN / SwinIR) detected. Using Sharp Lanczos3 + gentle denoise & unsharp mask for 3840px 4K-class masters and WebP/AVIF derivatives. aiUpscaled will be marked false.'
   );
 
   let processed = 0;
@@ -113,11 +95,10 @@ async function main() {
     }
 
     try {
-      const image = sharp(absSrc, { animated: false });
-      const meta = await image.metadata();
+      const meta = await sharp(absSrc, { animated: false }).metadata();
       const w = meta.width ?? 0;
       const h = meta.height ?? 0;
-      if (w < 40 || h < 40) {
+      if (w < 60 || h < 60) {
         skipped++;
         continue;
       }
@@ -129,75 +110,70 @@ async function main() {
 
       const baseName = item.id;
       const webpPath = path.join(DIRS.webp, `${baseName}.webp`);
+      const avifPath = path.join(DIRS.avif, `${baseName}.avif`);
       const thumbPath = path.join(DIRS.thumbnails, `${baseName}.webp`);
       const medPath = path.join(DIRS.medium, `${baseName}.webp`);
       const largePath = path.join(DIRS.large, `${baseName}.webp`);
+      const masterPath = path.join(DIRS.master, `${baseName}.webp`);
 
-      // Generate WebP at original size
-      await sharp(absSrc).webp({ quality: 86 }).toFile(webpPath);
-
-      // Generate thumbnail (400px max long edge, no enlargement)
-      await sharp(absSrc)
-        .resize({ width: 400, height: 400, fit: 'inside', withoutEnlargement: true })
-        .webp({ quality: 82 })
-        .toFile(thumbPath);
-
-      // Generate medium (800px max)
-      await sharp(absSrc)
-        .resize({ width: 800, height: 800, fit: 'inside', withoutEnlargement: true })
-        .webp({ quality: 85 })
-        .toFile(medPath);
-
-      // Generate large (1600px max, allow gentle Lanczos3 upscale for suitable artwork >= 250px)
       const longEdge = Math.max(w, h);
-      await sharp(absSrc)
-        .resize({
-          width: 1600,
-          height: 1600,
-          fit: 'inside',
-          withoutEnlargement: longEdge < 250,
-          kernel: sharp.kernel.lanczos3,
-        })
-        .webp({ quality: 88 })
-        .toFile(largePath);
+      const isLineArt = item.category === 'coloring-pages' || ext === '.gif';
 
-      const optimizedPaths: AssetRecord['optimizedPaths'] = {
-        webp: `/assets/optimized/webp/${baseName}.webp`,
-        thumbnail: `/assets/optimized/thumbnails/${baseName}.webp`,
-        medium: `/assets/optimized/medium/${baseName}.webp`,
-        large: `/assets/optimized/large/${baseName}.webp`,
-      };
-
-      // Generate AVIF & 4K-class master for suitable primary assets (>= 250px and not tiny UI graphics)
-      if (longEdge >= 250 && HIGH_RES_CATEGORIES.has(item.category)) {
-        const avifPath = path.join(DIRS.avif, `${baseName}.avif`);
-        await sharp(absSrc).avif({ quality: 72 }).toFile(avifPath);
-        optimizedPaths.avif = `/assets/optimized/avif/${baseName}.avif`;
-
-        // 4K target: ~3840px on the long edge, preserving exact aspect ratio
-        const targetLong = 3840;
-        const scale = targetLong / longEdge;
-        const targetW = Math.round(w * scale);
-        const targetH = Math.round(h * scale);
-
-        const masterPath = path.join(DIRS.master, `${baseName}.webp`);
-        await sharp(absSrc)
+      // Clean & enhance helper: gentle median denoise for compressed scans + balanced unsharp mask
+      const enhancePipeline = (targetW: number, targetH: number) => {
+        let p = sharp(absSrc)
+          .rotate()
           .resize({
             width: targetW,
             height: targetH,
             fit: 'inside',
             kernel: sharp.kernel.lanczos3,
-          })
-          .webp({ quality: 90 })
-          .toFile(masterPath);
+          });
+        if (!isLineArt && longEdge < 1200) {
+          p = p.median(3);
+        }
+        return p.sharpen({ sigma: isLineArt ? 0.6 : 0.85, m1: 0.4, m2: 1.4 });
+      };
 
-        item.upscaledPath = `/assets/optimized/master/${baseName}.webp`;
-        item.upscaledDimensions = { width: targetW, height: targetH };
-        item.upscaleMethod = aiCmd ? `${aiCmd} + sharp-webp` : 'sharp-lanczos3-4k-master (no local AI upscaler installed)';
-        upscaled4k++;
-      }
+      // Original-size clean WebP
+      await sharp(absSrc).rotate().webp({ quality: 90 }).toFile(webpPath);
 
-      item.optimizedPaths = optimizedPaths;
+      // Thumbnail (400px)
+      await sharp(absSrc)
+        .rotate()
+        .resize({ width: 400, height: 400, fit: 'inside', withoutEnlargement: true })
+        .webp({ quality: 85 })
+        .toFile(thumbPath);
+
+      // Medium (800px)
+      await enhancePipeline(800, 800).webp({ quality: 88 }).toFile(medPath);
+
+      // Large (1600px)
+      await enhancePipeline(1600, 1600).webp({ quality: 90 }).toFile(largePath);
+
+      // 4K-class master (3840px on long edge, preserving exact aspect ratio)
+      const scale = 3840 / longEdge;
+      const targetW = Math.round(w * scale);
+      const targetH = Math.round(h * scale);
+      await enhancePipeline(targetW, targetH).webp({ quality: 92 }).toFile(masterPath);
+
+      // AVIF high-res delivery (1600px)
+      await enhancePipeline(1600, 1600).avif({ quality: 78 }).toFile(avifPath);
+
+      item.upscaledPath = `/assets/optimized/master/${baseName}.webp`;
+      item.upscaledDimensions = { width: targetW, height: targetH };
+      item.upscaleMethod = aiCmd
+        ? `${aiCmd} + sharp-webp`
+        : 'sharp-lanczos3-denoise-sharpen-4k-master (no local AI upscaler installed)';
+      item.optimizedPaths = {
+        webp: `/assets/optimized/webp/${baseName}.webp`,
+        avif: `/assets/optimized/avif/${baseName}.avif`,
+        thumbnail: `/assets/optimized/thumbnails/${baseName}.webp`,
+        medium: `/assets/optimized/medium/${baseName}.webp`,
+        large: `/assets/optimized/large/${baseName}.webp`,
+      };
+
+      upscaled4k++;
       processed++;
     } catch (err) {
       console.warn(`Warning: failed processing ${item.id}:`, (err as Error).message);
