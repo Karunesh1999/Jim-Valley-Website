@@ -66,7 +66,8 @@ export const RainbowHistoryPage: React.FC = () => {
                   <ResponsiveImage
                     assetKey={item.image}
                     alt={item.caption}
-                    className="aspect-[4/3] w-full rounded-lg"
+                    fit="natural"
+                    className="w-full rounded-lg"
                   />
                   <figcaption className="mt-2 text-xs italic text-[#746E63]">{item.caption}</figcaption>
                 </figure>

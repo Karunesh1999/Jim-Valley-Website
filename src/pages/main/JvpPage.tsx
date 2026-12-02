@@ -89,14 +89,14 @@ export const JvpPage: React.FC = () => {
               <ResponsiveImage
                 assetKey="jim-valley-project-logo-2.jpg"
                 alt="Jim Valley Project Logo"
-                fit="contain"
-                className="rounded-lg aspect-[3/2] w-full bg-[#F4EFDF]"
+                fit="natural"
+                className="rounded-lg w-full"
               />
               <ResponsiveImage
                 assetKey="jvp-main.jpg"
                 alt="Jim Valley Project performing live"
-                fit="contain"
-                className="rounded-lg aspect-[16/9] w-full bg-[#F4EFDF]"
+                fit="natural"
+                className="rounded-lg w-full"
               />
             </div>
           </div>

@@ -168,11 +168,11 @@ export const HomePage: React.FC = () => {
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <div className="mx-auto max-w-md overflow-hidden rounded-2xl border border-[#DCD3BE] shadow-lg bg-[#F4EFDF] p-2">
+              <div className="mx-auto max-w-md overflow-hidden rounded-2xl border border-[#DCD3BE] shadow-lg bg-[#F4EFDF]">
                 <ResponsiveImage
                   assetKey={newestAlbum.coverImage}
                   alt="Hidden Gems album cover"
-                  fit="contain"
+                  fit="cover"
                   className="aspect-square w-full"
                 />
               </div>
@@ -236,6 +236,7 @@ export const HomePage: React.FC = () => {
                 <ResponsiveImage
                   assetKey="workshops.jpg"
                   alt="Jim Valley leading a Rainbow Planet school workshop"
+                  fit="cover-top"
                   className="aspect-[4/3] w-full"
                 />
               </div>

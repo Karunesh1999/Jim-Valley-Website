@@ -52,11 +52,11 @@ export const JourneyPage: React.FC = () => {
                   >
                     <Card className="overflow-hidden hover:shadow-md transition-shadow">
                       {item.image && (
-                        <div className="aspect-[16/10] w-full bg-[#F4EFDF] overflow-hidden border-b border-[#DCD3BE] p-2">
+                        <div className="aspect-[4/3] w-full bg-[#F4EFDF] overflow-hidden border-b border-[#DCD3BE]">
                           <ResponsiveImage
                             assetKey={item.image}
                             alt={item.title}
-                            fit="contain"
+                            fit="cover-top"
                             className="h-full w-full"
                           />
                         </div>

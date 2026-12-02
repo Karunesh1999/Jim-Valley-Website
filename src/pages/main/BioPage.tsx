@@ -59,12 +59,13 @@ export const BioPage: React.FC = () => {
                 {section.image && (
                   <div className={`lg:col-span-5 ${isEven ? '' : 'lg:order-1'}`}>
                     <figure className="overflow-hidden rounded-xl border border-[#DCD3BE] bg-[#FCFAF3] p-3 shadow-md">
-                      <div className="aspect-[4/3] overflow-hidden rounded-lg bg-[#F4EFDF]">
+                      <div className="overflow-hidden rounded-lg bg-[#F4EFDF]">
                         <ResponsiveImage
                           assetKey={section.image}
                           alt={section.imageCaption || section.title}
-                          fit="contain"
-                          className="h-full w-full"
+                          fit="natural"
+                          className="w-full"
+                          imgClassName="max-h-[460px] w-full object-cover object-top"
                         />
                       </div>
                       {section.imageCaption && (

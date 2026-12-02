@@ -10,7 +10,7 @@ interface ResponsiveImageProps {
   sizes?: string;
   priority?: boolean;
   preferOriginal?: boolean;
-  fit?: 'cover' | 'cover-top' | 'contain';
+  fit?: 'cover' | 'cover-top' | 'contain' | 'natural';
 }
 
 export const ResponsiveImage: React.FC<ResponsiveImageProps> = ({
@@ -53,9 +53,10 @@ export const ResponsiveImage: React.FC<ResponsiveImageProps> = ({
     : asset.master || asset.large || asset.webp || asset.original;
 
   const fitClass = {
-    cover: 'object-cover object-center',
-    'cover-top': 'object-cover object-top',
-    contain: 'object-contain object-center',
+    cover: 'h-full object-cover object-center',
+    'cover-top': 'h-full object-cover object-top',
+    contain: 'h-full object-contain object-center',
+    natural: 'h-auto object-contain',
   }[fit];
 
   return (
@@ -70,7 +71,7 @@ export const ResponsiveImage: React.FC<ResponsiveImageProps> = ({
         loading={priority ? 'eager' : 'lazy'}
         decoding={priority ? 'sync' : 'async'}
         onError={() => setErrored(true)}
-        className={cn('w-full h-full', fitClass, imgClassName)}
+        className={cn('w-full', fitClass, imgClassName)}
       />
     </picture>
   );

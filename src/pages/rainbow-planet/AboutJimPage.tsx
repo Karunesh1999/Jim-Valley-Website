@@ -62,14 +62,16 @@ export const AboutJimPage: React.FC = () => {
               <ResponsiveImage
                 assetKey="jimbio-photo.gif"
                 alt="Jim Valley songwriter portrait"
-                className="aspect-[4/5] w-full rounded-lg"
+                fit="natural"
+                className="w-full rounded-lg"
               />
             </div>
             <div className="overflow-hidden rounded-xl border border-[#DCD3BE] bg-[#FCFAF3] p-3 shadow">
               <ResponsiveImage
                 assetKey="jimvalley1b.jpg"
                 alt="Jim Valley working with Rainbow Planet students"
-                className="aspect-[4/3] w-full rounded-lg"
+                fit="natural"
+                className="w-full rounded-lg"
               />
             </div>
           </div>

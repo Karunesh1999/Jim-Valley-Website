@@ -57,13 +57,14 @@ export const RainbowPlanetIntroPage: React.FC = () => {
               <ResponsiveImage
                 assetKey="rainbowplanet-blue.png"
                 alt="Welcome to Rainbow Planet"
+                fit="contain"
                 className="w-full rounded-lg bg-[#FCFAF3]"
-                imgClassName="object-contain"
                 priority
               />
               <ResponsiveImage
                 assetKey="kids.jpg"
                 alt="Children participating in Rainbow Planet assembly"
+                fit="cover-top"
                 className="aspect-[4/3] w-full rounded-xl"
               />
             </div>
@@ -138,7 +139,7 @@ export const RainbowPlanetIntroPage: React.FC = () => {
             {RAINBOW_PROGRAMS.slice(0, 3).map((prog) => (
               <Card key={prog.slug} className="overflow-hidden flex flex-col">
                 <div className="aspect-[16/10] bg-[#F4EFDF]">
-                  <ResponsiveImage assetKey={prog.image} alt={prog.title} className="h-full w-full" />
+                  <ResponsiveImage assetKey={prog.image} alt={prog.title} fit="cover-top" className="h-full w-full" />
                 </div>
                 <CardHeader className="pb-2">
                   <CardTitle className="text-xl">{prog.title}</CardTitle>

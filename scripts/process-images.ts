@@ -119,7 +119,7 @@ async function main() {
       const longEdge = Math.max(w, h);
       const isLineArt = item.category === 'coloring-pages' || ext === '.gif';
 
-      // Clean & enhance helper: gentle median denoise for compressed scans + balanced unsharp mask
+      // Clean & enhance helper: Lanczos3 upscaling + crisp unsharp mask + subtle clarity boost for Rainbow Planet
       const enhancePipeline = (targetW: number, targetH: number) => {
         let p = sharp(absSrc)
           .rotate()
@@ -129,10 +129,14 @@ async function main() {
             fit: 'inside',
             kernel: sharp.kernel.lanczos3,
           });
-        if (!isLineArt && longEdge < 1200) {
-          p = p.median(3);
+        if (item.site === 'rainbow-planet' && !isLineArt) {
+          p = p.modulate({ saturation: 1.06, brightness: 1.01 });
         }
-        return p.sharpen({ sigma: isLineArt ? 0.6 : 0.85, m1: 0.4, m2: 1.4 });
+        return p.sharpen({
+          sigma: isLineArt ? 0.75 : 1.0,
+          m1: 0.55,
+          m2: 1.75,
+        });
       };
 
       // Original-size clean WebP

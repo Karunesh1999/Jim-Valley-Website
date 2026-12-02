@@ -12,11 +12,11 @@ export const ProductCard: React.FC<{ product: ShopProduct }> = ({ product }) => 
 
   return (
     <Card className="flex flex-col overflow-hidden hover:shadow-md transition-shadow">
-      <div className="aspect-square w-full bg-[#F4EFDF] overflow-hidden relative p-3">
+      <div className="aspect-square w-full bg-[#F4EFDF] overflow-hidden relative">
         <ResponsiveImage
           assetKey={product.image}
           alt={product.title}
-          fit="contain"
+          fit="cover"
           className="h-full w-full"
         />
         <div className="absolute top-3 left-3 flex flex-wrap gap-1.5">

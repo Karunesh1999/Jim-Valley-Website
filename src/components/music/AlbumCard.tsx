@@ -10,12 +10,12 @@ import { Button } from '@/components/ui/button';
 export const AlbumCard: React.FC<{ album: Album }> = ({ album }) => {
   return (
     <Card className="flex flex-col overflow-hidden group hover:shadow-lg transition-all duration-300">
-      <Link to={`/music/${album.slug}`} className="block relative aspect-square bg-[#F4EFDF] overflow-hidden p-2">
+      <Link to={`/music/${album.slug}`} className="block relative aspect-square bg-[#F4EFDF] overflow-hidden">
         <ResponsiveImage
           assetKey={album.coverImage}
           alt={`${album.title} album cover`}
-          fit="contain"
-          className="h-full w-full rounded-md"
+          fit="cover"
+          className="h-full w-full"
           imgClassName="transition-transform duration-500 group-hover:scale-105"
         />
         <div className="absolute top-3 left-3">

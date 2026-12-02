@@ -81,7 +81,8 @@ export const ProgramDetailLayout: React.FC<ProgramDetailLayoutProps> = ({
               <ResponsiveImage
                 assetKey={image}
                 alt={imageAlt}
-                className="aspect-[4/3] w-full rounded-xl"
+                fit="natural"
+                className="w-full rounded-xl"
                 priority
               />
             </div>
