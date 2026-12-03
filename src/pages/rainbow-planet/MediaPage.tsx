@@ -14,7 +14,7 @@ export const MediaPage: React.FC = () => {
       title="Rainbow Planet Media"
       description="Official media, videos, and press coverage for Jim Valley and Rainbow Planet."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -23,8 +23,7 @@ export const MediaPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow">Media &amp; Broadcasts</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">Media</h1>
+<h1 className="font-serif text-hero font-bold text-[#174B55]">Media</h1>
           <p className="text-base text-[#746E63]">
             Watch official Rainbow Planet workshop highlights, television appearances, and concert
             clips, or browse the archived press articles.

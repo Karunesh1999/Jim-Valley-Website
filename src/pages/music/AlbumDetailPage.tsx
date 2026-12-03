@@ -38,7 +38,7 @@ export const AlbumDetailPage: React.FC = () => {
       title={`${album.title} (${album.year})`}
       description={album.description}
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-14">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-14">
         <Breadcrumbs
           items={[
             { label: 'Music & Discography', to: '/music' },

@@ -1,8 +1,6 @@
 import React from 'react';
-import { Feather } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
-import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 export const KidsPoetryPage: React.FC = () => {
@@ -12,7 +10,7 @@ export const KidsPoetryPage: React.FC = () => {
       title="Kids' Poetry — Rainbow Planet"
       description="Collaborative student poetry written during Rainbow Planet school workshops."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -22,11 +20,7 @@ export const KidsPoetryPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow" className="inline-flex items-center gap-1.5">
-            <Feather className="h-3.5 w-3.5" />
-            <span>Student Songwriting</span>
-          </Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">Kids’ Poetry</h1>
+<h1 className="font-serif text-hero font-bold text-[#174B55]">Kids’ Poetry</h1>
           <p className="text-base text-[#746E63]">
             During Rainbow Planet residencies, classrooms write cooperative poems that Jim sets to
             music on the spot—helping young writers hear their own words come alive as songs.

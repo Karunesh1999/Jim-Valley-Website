@@ -4,7 +4,6 @@ import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { ProductCard } from '@/components/shop/ProductCard';
 import { SHOP_PRODUCTS } from '@/data/products';
-import { Badge } from '@/components/ui/badge';
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
 export const RainbowStorePage: React.FC = () => {
@@ -24,7 +23,7 @@ export const RainbowStorePage: React.FC = () => {
       title="Rainbow Planet Store"
       description="Children's music CDs, DVDs, books, musical play, and adult contemporary CDs from Rainbow Planet."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -33,8 +32,7 @@ export const RainbowStorePage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow">Official Rainbow Planet Catalog</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">
+<h1 className="font-serif text-hero font-bold text-[#174B55]">
             Rainbow Planet Store
           </h1>
           <p className="text-base text-[#746E63]">

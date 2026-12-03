@@ -2,7 +2,6 @@ import React from 'react';
 import { MessageCircleHeart } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
-import { Badge } from '@/components/ui/badge';
 import { Card, CardContent } from '@/components/ui/card';
 
 const STUDENT_REFLECTIONS = [
@@ -18,7 +17,7 @@ export const KidsTestimonialsPage: React.FC = () => {
       title="What Kids Say — Rainbow Planet"
       description="Reflections and stories from students who participated in Rainbow Planet workshops (with student privacy protected)."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -28,8 +27,7 @@ export const KidsTestimonialsPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow">Student Voices</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">What Kids Say</h1>
+<h1 className="font-serif text-hero font-bold text-[#174B55]">What Kids Say</h1>
           <p className="text-base text-[#746E63]">
             Memorable moments and student reactions from Rainbow Planet school visits. To protect
             children’s privacy, no personal student names or identifying details are published.

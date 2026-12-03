@@ -14,7 +14,7 @@ export const LessonPlansPage: React.FC = () => {
       title="Lesson Plans — Rainbow Planet"
       description="Lesson plans, poetry writing ideas, and downloadable PDF guides for Rainbow Planet educators."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-12">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-12">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -24,8 +24,7 @@ export const LessonPlansPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow">Educator Library</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">Lesson Plans</h1>
+<h1 className="font-serif text-hero font-bold text-[#174B55]">Lesson Plans</h1>
           <p className="text-base text-[#746E63]">
             Downloadable classroom guides and poetry writing inspiration from teachers who prepared
             their classes for Jim Valley’s visits.

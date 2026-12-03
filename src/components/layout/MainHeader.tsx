@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ChevronDown, Guitar, Menu, Sparkles } from 'lucide-react';
+import { ChevronDown, Guitar, Menu, Rainbow } from 'lucide-react';
 import { MAIN_NAV_GROUPS, RAINBOW_PLANET_NAV } from '@/data/navigation';
 import { Button } from '@/components/ui/button';
 import {
@@ -185,7 +185,7 @@ export const MainHeader: React.FC = () => {
                   <AccordionItem value="rainbow">
                     <AccordionTrigger className="px-3 py-2.5 text-sm font-semibold text-[#174B55]">
                       <span className="inline-flex items-center gap-1.5">
-                        <Sparkles className="h-4 w-4 text-[#C68A22]" />
+                        <Rainbow className="h-4 w-4 text-[#C68A22]" />
                         Rainbow Planet
                       </span>
                     </AccordionTrigger>

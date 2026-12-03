@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { ResponsiveImage } from '@/components/common/ResponsiveImage';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 
 export const AboutJimPage: React.FC = () => {
@@ -13,7 +12,7 @@ export const AboutJimPage: React.FC = () => {
       title="About Jim — Rainbow Planet"
       description="Poet, Songwriter, Educator and Friend — how Jim Valley began Rainbow Planet in 1980."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -22,8 +21,7 @@ export const AboutJimPage: React.FC = () => {
         />
 
         <header className="space-y-4">
-          <Badge variant="rainbow">Poet, Songwriter, Educator &amp; Friend</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">About Jim Valley</h1>
+<h1 className="font-serif text-hero font-bold text-[#174B55]">About Jim Valley</h1>
         </header>
 
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">

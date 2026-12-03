@@ -1,12 +1,11 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Sparkles, Music, BookOpen, Palette, School, Calendar } from 'lucide-react';
+import { Music, BookOpen, Palette, School, Calendar, HeartHandshake, Smile, Globe, Leaf } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { ResponsiveImage } from '@/components/common/ResponsiveImage';
 import { SectionHeading } from '@/components/common/SectionHeading';
 import { RAINBOW_PILLARS, RAINBOW_PROGRAMS } from '@/data/programs';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -17,14 +16,13 @@ export const RainbowPlanetIntroPage: React.FC = () => {
       title="Rainbow Planet — Children's Music & Joyful Education"
       description="Rainbow Planet Children's Music Workshops take kids and teachers on a cooperative adventure of creative expression through music, movement, and art."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-16">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-16">
         <Breadcrumbs items={[{ label: 'Rainbow Planet' }]} />
 
         {/* Hero */}
         <section className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7 space-y-5">
-            <Badge variant="rainbow">Children’s Music &amp; Joyful Education</Badge>
-            <h1 className="font-serif text-hero font-bold text-[#174B55]">
+<h1 className="font-serif text-hero font-bold text-[#174B55]">
               RAINBOW PLANET
             </h1>
             <p className="font-display text-xl sm:text-2xl italic text-[#4D8B55]">
@@ -79,14 +77,18 @@ export const RainbowPlanetIntroPage: React.FC = () => {
             subtitle="Since 1980, Jim Valley has helped children in 20 countries on 5 continents feel special and creative."
           />
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {RAINBOW_PILLARS.map((pillar) => (
-              <Card key={pillar} className="border-l-4 border-l-[#4D8B55]">
-                <CardContent className="p-5 flex items-start gap-3">
-                  <Sparkles className="h-5 w-5 shrink-0 text-[#D9A738] mt-0.5" />
-                  <p className="font-medium text-sm sm:text-base text-[#174B55]">{pillar}</p>
-                </CardContent>
-              </Card>
-            ))}
+            {RAINBOW_PILLARS.map((pillar, idx) => {
+              const PILLAR_ICONS = [Palette, HeartHandshake, Smile, Globe, Leaf, Music];
+              const PillarIcon = PILLAR_ICONS[idx % PILLAR_ICONS.length];
+              return (
+                <Card key={pillar} className="border-l-4 border-l-[#4D8B55]">
+                  <CardContent className="p-5 flex items-start gap-3">
+                    <PillarIcon className="h-5 w-5 shrink-0 text-[#4D8B55] mt-0.5" />
+                    <p className="font-medium text-sm sm:text-base text-[#174B55]">{pillar}</p>
+                  </CardContent>
+                </Card>
+              );
+            })}
           </div>
         </section>
 

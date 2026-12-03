@@ -1,9 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { BookOpen, FileText, Image as ImageIcon, Music, Quote, Footprints } from 'lucide-react';
+import { FileText, Image as ImageIcon, Music, Quote, Footprints } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -47,7 +46,7 @@ export const TeachersHubPage: React.FC = () => {
       title="Teacher Resources Hub — Rainbow Planet"
       description="Classroom resources for teachers: song lyrics index, movement sheets, lesson plans, posters, and educator testimonials."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -56,11 +55,7 @@ export const TeachersHubPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow" className="inline-flex items-center gap-1.5">
-            <BookOpen className="h-3.5 w-3.5" />
-            <span>For Educators</span>
-          </Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">
+<h1 className="font-serif text-hero font-bold text-[#174B55]">
             Teacher Resources Hub
           </h1>
           <p className="text-base sm:text-lg text-[#746E63]">

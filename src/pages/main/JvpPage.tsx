@@ -54,14 +54,13 @@ export const JvpPage: React.FC = () => {
       title="Jim Valley Project"
       description="Official band profile of the Jim Valley Project — formation story, musicians, live concert videos, and booking."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-16">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-16">
         <Breadcrumbs items={[{ label: 'Jim Valley Project' }]} />
 
         {/* Hero */}
         <section className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7 space-y-5">
-            <Badge variant="amber">Live Band • Formed 2017</Badge>
-            <h1 className="font-serif text-hero font-bold text-[#174B55]">
+<h1 className="font-serif text-hero font-bold text-[#174B55]">
               Jim Valley Project
             </h1>
             <p className="text-base sm:text-lg text-[#29251F]/85 leading-relaxed">

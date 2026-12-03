@@ -14,12 +14,11 @@ export const JourneyPage: React.FC = () => {
       title="Jim Valley's Journey"
       description="Interactive chronological timeline of Jim Valley's musical journey from 1953 to 2025."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <Breadcrumbs items={[{ label: "Jim Valley's Journey" }]} />
 
         <header className="max-w-3xl space-y-4 mb-14">
-          <Badge variant="amber">Interactive Timeline</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">
+<h1 className="font-serif text-hero font-bold text-[#174B55]">
             Jim Valley’s Journey
           </h1>
           <p className="text-base sm:text-lg text-[#746E63] leading-relaxed">

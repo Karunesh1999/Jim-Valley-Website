@@ -2,7 +2,6 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Guitar, Mail, ExternalLink } from 'lucide-react';
 import { STREAMING_PLATFORMS } from '@/data/navigation';
-import { NewsletterForm } from '@/components/common/NewsletterForm';
 
 export const Footer: React.FC = () => {
   return (

@@ -2,7 +2,6 @@ import React from 'react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { ResponsiveImage } from '@/components/common/ResponsiveImage';
-import { Badge } from '@/components/ui/badge';
 
 const HISTORY_ITEMS = [
   {
@@ -38,7 +37,7 @@ export const RainbowHistoryPage: React.FC = () => {
       title="Rainbow Planet History — How I Became a Singer"
       description="My Musical History: How I Became a Singer by Jim Valley."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-12">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-12">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -47,8 +46,7 @@ export const RainbowHistoryPage: React.FC = () => {
         />
 
         <header className="space-y-4">
-          <Badge variant="rainbow">Musical History</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">
+<h1 className="font-serif text-hero font-bold text-[#174B55]">
             My Musical History: How I Became a Singer
           </h1>
           <p className="text-sm font-medium text-[#C68A22]">By Jim Valley</p>

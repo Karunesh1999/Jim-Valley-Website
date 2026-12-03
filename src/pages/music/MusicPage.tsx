@@ -6,7 +6,6 @@ import { STREAMING_PLATFORMS } from '@/data/navigation';
 import { MusicPlayer } from '@/components/music/MusicPlayer';
 import { AlbumCard } from '@/components/music/AlbumCard';
 import { StreamingLinks } from '@/components/music/StreamingLinks';
-import { Badge } from '@/components/ui/badge';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
 export const MusicPage: React.FC = () => {
@@ -20,12 +19,11 @@ export const MusicPage: React.FC = () => {
       title="Music & Discography"
       description="Explore Jim Valley's adult contemporary albums (Hidden Gems, Toward the Sacred, Sit Upon the Moon, A Garden Faire, Rolling Sea) and Rainbow Planet children's music series."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <Breadcrumbs items={[{ label: 'Music & Discography' }]} />
 
         <header className="max-w-3xl space-y-4 mb-10">
-          <Badge variant="amber">Discography</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">
+<h1 className="font-serif text-hero font-bold text-[#174B55]">
             Music &amp; Discography
           </h1>
           <p className="text-base sm:text-lg text-[#746E63] leading-relaxed">

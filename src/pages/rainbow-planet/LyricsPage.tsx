@@ -3,7 +3,6 @@ import { Search, ExternalLink, FileText } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { SONG_LYRICS_INDEX } from '@/data/resources';
-import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
@@ -23,7 +22,7 @@ export const LyricsPage: React.FC = () => {
       title="Song Lyrics Index — Rainbow Planet"
       description="Searchable index of Rainbow Planet song lyric resources with links to authorized originals."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-8">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-8">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -33,8 +32,7 @@ export const LyricsPage: React.FC = () => {
         />
 
         <header className="space-y-4">
-          <Badge variant="rainbow">Teacher Resources</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">Song Lyrics Index</h1>
+<h1 className="font-serif text-hero font-bold text-[#174B55]">Song Lyrics Index</h1>
           <p className="text-base text-[#746E63]">
             Search songs across Jim Valley’s Rainbow Planet albums. To respect copyright, each
             entry links directly to its authorized resource on rainbowplanet.com, or download the

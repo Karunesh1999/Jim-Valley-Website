@@ -4,7 +4,6 @@ import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { ResponsiveImage } from '@/components/common/ResponsiveImage';
 import { BIOGRAPHY_SECTIONS } from '@/data/biography';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 
 export const BioPage: React.FC = () => {
@@ -13,13 +12,12 @@ export const BioPage: React.FC = () => {
       title="Biography — A Saga of Rock, Roll... and Rainbows"
       description="The complete editorial biography of Jim Valley: Early Days, The Viceroys, Don & The Goodtimes, Paul Revere & The Raiders, Rainbow Planet, Rolling Sea, and Jim Valley Project."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <Breadcrumbs items={[{ label: 'Biography' }]} />
 
         {/* Header */}
         <header className="max-w-3xl space-y-4 border-b border-[#DCD3BE] pb-10">
-          <Badge variant="amber">Biography</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">
+<h1 className="font-serif text-hero font-bold text-[#174B55]">
             A Saga of Rock, Roll... and Rainbows
           </h1>
           <p className="text-base sm:text-lg text-[#746E63] leading-relaxed">

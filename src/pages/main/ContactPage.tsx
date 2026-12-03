@@ -1,10 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Sparkles, Calendar } from 'lucide-react';
+import { Mail, School, Calendar } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { ContactForm } from '@/components/forms/ContactForm';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -14,12 +13,11 @@ export const ContactPage: React.FC = () => {
       title="Contact Jim Valley"
       description="Contact Jim Valley for music inquiries, concerts, and general questions."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-12">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-12">
         <Breadcrumbs items={[{ label: 'Contact' }]} />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="amber">Get in Touch</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">Contact</h1>
+<h1 className="font-serif text-hero font-bold text-[#174B55]">Contact</h1>
           <p className="text-base sm:text-lg text-[#746E63] leading-relaxed">
             Reach out to Jim Valley for music inquiries, album questions, or concert appearances.
           </p>
@@ -59,7 +57,7 @@ export const ContactPage: React.FC = () => {
             <Card className="border-[#4D8B55]/30 bg-[#4D8B55]/5">
               <CardHeader>
                 <CardTitle className="text-xl flex items-center gap-2">
-                  <Sparkles className="h-5 w-5 text-[#4D8B55]" />
+                  <School className="h-5 w-5 text-[#4D8B55]" />
                   <span>Rainbow Planet School Bookings</span>
                 </CardTitle>
               </CardHeader>

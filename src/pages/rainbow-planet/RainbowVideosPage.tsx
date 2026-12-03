@@ -12,7 +12,7 @@ export const RainbowVideosPage: React.FC = () => {
       title="Videos — Rainbow Planet"
       description="Watch Rainbow Planet workshop videos, Jim's Garden, and classic 1960s Raiders television clips."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -21,8 +21,7 @@ export const RainbowVideosPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow">Video Gallery</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">
+<h1 className="font-serif text-hero font-bold text-[#174B55]">
             Rainbow Planet Videos
           </h1>
           <p className="text-base text-[#746E63]">

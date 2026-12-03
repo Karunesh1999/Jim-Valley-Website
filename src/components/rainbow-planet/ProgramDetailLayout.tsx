@@ -34,7 +34,7 @@ export const ProgramDetailLayout: React.FC<ProgramDetailLayoutProps> = ({
 }) => {
   return (
     <PageContainer rainbow title={`${title} — Rainbow Planet`} description={description}>
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-12">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-12">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },

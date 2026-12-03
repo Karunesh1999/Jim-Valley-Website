@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { Palette, Brush, Feather, MessageCircleHeart } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -41,7 +40,7 @@ export const KidsHubPage: React.FC = () => {
       title="Kids Activity Hub — Rainbow Planet"
       description="Printable coloring pages, kids art gallery, poetry, and reflections from Rainbow Planet students."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -50,8 +49,7 @@ export const KidsHubPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow">For Kids &amp; Families</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">Kids Activity Hub</h1>
+<h1 className="font-serif text-hero font-bold text-[#174B55]">Kids Activity Hub</h1>
           <p className="text-base sm:text-lg text-[#746E63]">
             Welcome to the Rainbow Planet Kids Zone! Color, create, read poetry, and explore art
             inspired by friendship, nature, and imagination.

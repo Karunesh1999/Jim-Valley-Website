@@ -1,5 +1,5 @@
 import React from 'react';
-import { ExternalLink, BookOpen } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { ResponsiveImage } from '@/components/common/ResponsiveImage';
@@ -23,7 +23,7 @@ export const BooksPage: React.FC = () => {
       title="Books & Musical Play — Rainbow Planet"
       description="The Rainbow Planet Book Series (Big Books & Student Books) and Wishes Come True musical play by Jim Valley."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-12">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-12">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -32,11 +32,7 @@ export const BooksPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow" className="inline-flex items-center gap-1.5">
-            <BookOpen className="h-3.5 w-3.5" />
-            <span>Reading &amp; Music</span>
-          </Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">
+<h1 className="font-serif text-hero font-bold text-[#174B55]">
             Rainbow Planet Books &amp; Musical Play
           </h1>
           <p className="text-base text-[#746E63]">

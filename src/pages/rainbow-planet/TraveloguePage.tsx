@@ -1,9 +1,7 @@
 import React from 'react';
-import { Globe } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { ImageGallery } from '@/components/common/ImageGallery';
-import { Badge } from '@/components/ui/badge';
 
 const TRAVEL_STOPS = [
   {
@@ -35,7 +33,7 @@ export const TraveloguePage: React.FC = () => {
       title="Travelogue — 20 Countries on 5 Continents"
       description="Follow Jim Valley's international Rainbow Planet travels across 20 countries on 5 continents."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -44,11 +42,7 @@ export const TraveloguePage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow" className="inline-flex items-center gap-1.5">
-            <Globe className="h-3.5 w-3.5" />
-            <span>International Troubadour</span>
-          </Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">Travelogue</h1>
+<h1 className="font-serif text-hero font-bold text-[#174B55]">Travelogue</h1>
           <p className="text-base sm:text-lg text-[#746E63] leading-relaxed">
             Touted by educators as an International Troubadour, Jim Valley has brought the magic of
             music and motion to children in 20 countries on 5 continents—including the United

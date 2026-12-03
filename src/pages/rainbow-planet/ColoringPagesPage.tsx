@@ -5,7 +5,6 @@ import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { ResponsiveImage } from '@/components/common/ResponsiveImage';
 import { COLORING_PAGES } from '@/data/resources';
 import { getImageAsset } from '@/data/images';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -25,7 +24,7 @@ export const ColoringPagesPage: React.FC = () => {
       title="Coloring Pages — Rainbow Planet"
       description="Printable Rainbow Planet coloring pages featuring Jim Valley song illustrations."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -35,8 +34,7 @@ export const ColoringPagesPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow">Printable Activities</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">Coloring Pages</h1>
+<h1 className="font-serif text-hero font-bold text-[#174B55]">Coloring Pages</h1>
           <p className="text-base text-[#746E63]">
             Original Rainbow Planet coloring book illustrations. Print directly or download to
             color at home or in the classroom!

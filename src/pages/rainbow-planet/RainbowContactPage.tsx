@@ -4,7 +4,6 @@ import { Mail, Phone, Calendar, AlertCircle } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { ContactForm } from '@/components/forms/ContactForm';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -15,7 +14,7 @@ export const RainbowContactPage: React.FC = () => {
       title="Rainbow Planet Contact"
       description="Contact Rainbow Planet for school assemblies, workshops, wholesale orders, and educational conferences."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-12">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-12">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -24,8 +23,7 @@ export const RainbowContactPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow">School &amp; Educational Inquiries</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">
+<h1 className="font-serif text-hero font-bold text-[#174B55]">
             Rainbow Planet Contact
           </h1>
           <p className="text-base text-[#746E63]">

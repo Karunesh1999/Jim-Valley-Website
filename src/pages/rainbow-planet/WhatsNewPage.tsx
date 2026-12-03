@@ -13,7 +13,7 @@ export const WhatsNewPage: React.FC = () => {
       title="What's New — Rainbow Planet"
       description="Latest album releases, Jim Valley Project concerts, and Rainbow Planet updates."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -22,8 +22,7 @@ export const WhatsNewPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow">Updates &amp; Highlights</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">What’s New</h1>
+<h1 className="font-serif text-hero font-bold text-[#174B55]">What’s New</h1>
           <p className="text-base text-[#746E63]">
             Recent highlights across Jim Valley’s adult contemporary releases, Jim Valley Project,
             and Rainbow Planet.

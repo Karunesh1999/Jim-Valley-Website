@@ -4,7 +4,6 @@ import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { ImageGallery } from '@/components/common/ImageGallery';
 import { TEACHER_MOVEMENTS } from '@/data/resources';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 
 export const MovementsPage: React.FC = () => {
@@ -14,7 +13,7 @@ export const MovementsPage: React.FC = () => {
       title="Song Movements — Rainbow Planet"
       description="Illustrated movement sheets for Rainbow Planet songs including Hand Jive, Penguins, Splish Splash, Joy-oy-oy, and Friendship Train."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -24,8 +23,7 @@ export const MovementsPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow">Movement &amp; Music</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">Song Movements</h1>
+<h1 className="font-serif text-hero font-bold text-[#174B55]">Song Movements</h1>
           <p className="text-base text-[#746E63]">
             Movement and music work together—click any movement sheet below to enlarge, or download
             the <em>Friendship Train</em> movement guide PDF.

@@ -1,11 +1,10 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Sparkles, ExternalLink, Info } from 'lucide-react';
+import { Disc3, ExternalLink, Info } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { ProductCard } from '@/components/shop/ProductCard';
 import { SHOP_PRODUCTS } from '@/data/products';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 
 export const ShopPage: React.FC = () => {
@@ -18,12 +17,11 @@ export const ShopPage: React.FC = () => {
       title="Jim Valley Music Shop"
       description="Order personally autographed Jim Valley adult contemporary CDs with free shipping, or explore the 3-CD Special Combo Offer."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-12">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-12">
         <Breadcrumbs items={[{ label: 'Music Shop' }]} />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="amber">Official Music Store</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">
+<h1 className="font-serif text-hero font-bold text-[#174B55]">
             Jim Valley Music Shop
           </h1>
           <p className="text-base sm:text-lg text-[#746E63] leading-relaxed">
@@ -56,7 +54,7 @@ export const ShopPage: React.FC = () => {
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 rounded-2xl border border-[#DCD3BE] bg-gradient-to-r from-[#4D8B55]/10 to-[#4E8FB5]/10 p-8">
           <div className="space-y-1.5">
             <p className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-[#4D8B55]">
-              <Sparkles className="h-4 w-4" />
+              <Disc3 className="h-4 w-4" />
               <span>Children’s Music, Books &amp; DVDs</span>
             </p>
             <h2 className="font-serif text-2xl font-bold text-[#174B55]">

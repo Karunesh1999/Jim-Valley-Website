@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ChevronDown, Sparkles } from 'lucide-react';
+import { ChevronDown, Rainbow } from 'lucide-react';
 import { RAINBOW_PLANET_NAV } from '@/data/navigation';
 import {
   DropdownMenu,
@@ -29,7 +29,7 @@ export const RainbowHeader: React.FC = () => {
           to="/rainbow-planet"
           className="inline-flex items-center gap-2 font-serif text-sm sm:text-base font-bold text-[#174B55] hover:text-[#4D8B55] transition-colors"
         >
-          <Sparkles className="h-4 w-4 text-[#D96B52]" />
+          <Rainbow className="h-4 w-4 text-[#D96B52]" />
           <span>Rainbow Planet</span>
         </Link>
 

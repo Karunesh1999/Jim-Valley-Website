@@ -14,7 +14,7 @@ export const PressPage: React.FC = () => {
       title="Press & Media Coverage — Rainbow Planet"
       description="Archived newspaper features and press coverage of Jim Valley and Rainbow Planet school programs."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -23,8 +23,7 @@ export const PressPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow">Press Archive</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">
+<h1 className="font-serif text-hero font-bold text-[#174B55]">
             Press &amp; Media Coverage
           </h1>
           <p className="text-base text-[#746E63]">

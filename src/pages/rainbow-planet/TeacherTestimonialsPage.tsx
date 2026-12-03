@@ -2,7 +2,6 @@ import React from 'react';
 import { Quote } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
-import { Badge } from '@/components/ui/badge';
 import { Card, CardContent } from '@/components/ui/card';
 
 const TEACHER_QUOTES = [
@@ -30,7 +29,7 @@ export const TeacherTestimonialsPage: React.FC = () => {
       title="What Teachers Say — Rainbow Planet"
       description="Verified educator reflections on Jim Valley's Rainbow Planet school assemblies and residencies."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -40,8 +39,7 @@ export const TeacherTestimonialsPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow">Educator Voices</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">What Teachers Say</h1>
+<h1 className="font-serif text-hero font-bold text-[#174B55]">What Teachers Say</h1>
           <p className="text-base text-[#746E63]">
             Verified feedback from teachers and school communities who have hosted Rainbow Planet
             workshops and assemblies.

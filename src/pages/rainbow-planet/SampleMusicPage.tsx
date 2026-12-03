@@ -6,7 +6,6 @@ import { StreamingLinks } from '@/components/music/StreamingLinks';
 import { STREAMING_PLATFORMS } from '@/data/navigation';
 import { ALBUMS } from '@/data/albums';
 import { AlbumCard } from '@/components/music/AlbumCard';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 
 export const SampleMusicPage: React.FC = () => {
@@ -18,7 +17,7 @@ export const SampleMusicPage: React.FC = () => {
       title="Sample Jim's Music — Rainbow Planet"
       description="Listen to Jim Valley's Rainbow Planet children's music on official streaming platforms."
     >
-      <div className="w-full px-4 py-12 sm:px-6 lg:px-8 space-y-10">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 space-y-10">
         <Breadcrumbs
           items={[
             { label: 'Rainbow Planet', to: '/rainbow-planet' },
@@ -27,8 +26,7 @@ export const SampleMusicPage: React.FC = () => {
         />
 
         <header className="max-w-3xl space-y-4">
-          <Badge variant="rainbow">Listen Online</Badge>
-          <h1 className="font-serif text-hero font-bold text-[#174B55]">
+<h1 className="font-serif text-hero font-bold text-[#174B55]">
             Sample Jim’s Music
           </h1>
           <p className="text-base text-[#746E63]">

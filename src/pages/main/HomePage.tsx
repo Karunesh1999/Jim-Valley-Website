@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, Disc3, Guitar, Music, Sparkles, Quote, Calendar } from 'lucide-react';
+import { ArrowRight, Disc3, Guitar, Music, GraduationCap, Calendar } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { ResponsiveImage } from '@/components/common/ResponsiveImage';
 import { SectionHeading } from '@/components/common/SectionHeading';
@@ -123,7 +123,7 @@ export const HomePage: React.FC = () => {
           <Card className="hover:shadow-md transition-shadow">
             <CardHeader>
               <div className="mb-2 flex h-11 w-11 items-center justify-center rounded-lg bg-[#4D8B55]/15 text-[#4D8B55]">
-                <Sparkles className="h-6 w-6" />
+                <GraduationCap className="h-6 w-6" />
               </div>
               <CardTitle>Children’s Music Educator</CardTitle>
             </CardHeader>
@@ -340,37 +340,6 @@ export const HomePage: React.FC = () => {
               </Card>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* VERIFIED TESTIMONIALS */}
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-        <SectionHeading
-          eyebrow="From Listeners &amp; Educators"
-          title="Verified Praise"
-          align="center"
-        />
-        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
-          <Card className="p-6">
-            <Quote className="h-7 w-7 text-[#C68A22] mb-3" />
-            <blockquote className="font-display text-lg italic text-[#29251F] leading-relaxed">
-              &ldquo;This touches the heart and carries it to the most wonderful place. It’s
-              mesmerizing.&rdquo;
-            </blockquote>
-            <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-[#746E63]">
-              — Nancy Immel, on <em>A Garden Faire</em>
-            </p>
-          </Card>
-          <Card className="p-6">
-            <Quote className="h-7 w-7 text-[#4D8B55] mb-3" />
-            <blockquote className="font-display text-lg italic text-[#29251F] leading-relaxed">
-              &ldquo;Jim brings something special to our schools—music, song, dance, poetry and a
-              sense of community and friendship.&rdquo;
-            </blockquote>
-            <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-[#746E63]">
-              — Rainbow Planet School Community Review
-            </p>
-          </Card>
         </div>
       </section>
 
