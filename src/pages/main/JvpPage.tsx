@@ -85,18 +85,13 @@ export const JvpPage: React.FC = () => {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="overflow-hidden rounded-2xl border border-[#DCD3BE] bg-[#FCFAF3] p-4 shadow-lg space-y-3">
-              <ResponsiveImage
-                assetKey="jim-valley-project-logo-2.jpg"
-                alt="Jim Valley Project Logo"
-                fit="natural"
-                className="rounded-lg w-full"
-              />
+            <div className="overflow-hidden rounded-2xl border border-[#DCD3BE] bg-[#FCFAF3] p-3 shadow-lg">
               <ResponsiveImage
                 assetKey="jvp-main.jpg"
                 alt="Jim Valley Project performing live"
                 fit="natural"
-                className="rounded-lg w-full"
+                className="rounded-xl w-full"
+                priority
               />
             </div>
           </div>

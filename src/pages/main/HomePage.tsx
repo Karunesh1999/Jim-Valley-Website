@@ -34,9 +34,7 @@ export const HomePage: React.FC = () => {
               transition={{ duration: 0.6 }}
               className="lg:col-span-7 space-y-6"
             >
-              <Badge variant="amber" className="uppercase tracking-[0.18em]">
-                Official Artist Archive &amp; Portfolio
-              </Badge>
+
               <h1 className="font-serif text-hero font-bold text-[#174B55]">
                 JIM VALLEY
               </h1>
@@ -178,7 +176,7 @@ export const HomePage: React.FC = () => {
               </div>
             </div>
             <div className="lg:col-span-7 space-y-5">
-              <Badge variant="amber">Newest Album Release • {newestAlbum.year}</Badge>
+              
               <h2 className="font-serif text-section-title font-bold text-[#174B55]">
                 {newestAlbum.title}
               </h2>
@@ -210,9 +208,7 @@ export const HomePage: React.FC = () => {
         <div className="overflow-hidden rounded-2xl border border-[#DCD3BE] bg-gradient-to-br from-[#174B55] to-[#235F68] text-[#FCFAF3] shadow-xl">
           <div className="grid grid-cols-1 lg:grid-cols-12">
             <div className="p-8 sm:p-12 lg:col-span-7 space-y-5">
-              <Badge className="bg-[#D5AD62] text-[#25201C] border-none">
-                Educational Platform &amp; Workshops
-              </Badge>
+              
               <h2 className="font-serif text-section-title font-bold text-[#FCFAF3]">
                 The Magic of Rainbow Planet
               </h2>

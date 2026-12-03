@@ -28,7 +28,7 @@ export const Footer: React.FC = () => {
               American folk-rock singer-songwriter, Northwest Rock &amp; Roll icon, and founder of
               Rainbow Planet children’s music &amp; educational workshops.
             </p>
-            <NewsletterForm variant="dark" />
+            
           </div>
 
           {/* Main Website */}
